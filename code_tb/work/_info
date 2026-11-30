@@ -1,0 +1,165 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 de:/Quartus_Lite_Projects/UART/code_tb
+vapb_data_buffer
+Z2 2../UART_3/sync_edge_det.v|../UART_3/apb_data_buffer.v|../UART_3/apb_master_controller.v|../UART_3/spi_controller.v|../UART_3/spi2apb.v|code_tb.v
+Z3 !s110 1796055269
+!i10b 1
+!s100 7B7e_JEJ@FUVdL>FYIFLP2
+I308j2:P:;RjO5oBC1P;;c3
+R1
+w1796054242
+8../UART_3/apb_data_buffer.v
+F../UART_3/apb_data_buffer.v
+!i122 0
+L0 1 85
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z6 !s108 1796055269.000000
+Z7 !s107 code_tb.v|../UART_3/spi2apb.v|../UART_3/spi_controller.v|../UART_3/apb_master_controller.v|../UART_3/apb_data_buffer.v|../UART_3/sync_edge_det.v|
+Z8 !s90 -reportprogress|300|-lint|-work|work|../UART_3/sync_edge_det.v|../UART_3/apb_data_buffer.v|../UART_3/apb_master_controller.v|../UART_3/spi_controller.v|../UART_3/spi2apb.v|code_tb.v|
+!i113 0
+Z9 o-lint -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 tCvgOpt 0 defaultOptions 1085333592
+vapb_master_controller
+R2
+R3
+!i10b 1
+!s100 o]UgaKBUO8@@49oo<zA^W0
+I7_?3`4FGbKBAmV0kPnE6C0
+R1
+w1796051599
+8../UART_3/apb_master_controller.v
+F../UART_3/apb_master_controller.v
+!i122 0
+L0 1 63
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vcode_tb
+R2
+R3
+!i10b 1
+!s100 d1ESmO>9j[[IzA23XJ5FM3
+IB5WXY<0mHfI`?P9n:7`:n0
+R1
+w1796054628
+8code_tb.v
+Fcode_tb.v
+!i122 0
+L0 3 355
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+Tcode_tb_opt
+!i145 1
+!i144 0
+!s110 1796055271
+VbJ1mmF`EBD6S5;_IFX6Tk1
+04 7 4 work code_tb fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U8 
+!s135 nogc
+o+acc -work work
+tCvgOpt 0 defaultOptions 1107585188
+ncode_tb_opt
+OL;O;2025.2;82
+vspi2apb
+R2
+R3
+!i10b 1
+!s100 ``^D?XEHg?f:eP]:kKHo00
+ITfX;U;[jI>EhE5?>`>:TA1
+R1
+w1796054975
+8../UART_3/spi2apb.v
+F../UART_3/spi2apb.v
+!i122 0
+L0 1 158
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vspi_controller
+R2
+R3
+!i10b 1
+!s100 38=lRPGLPbVGQEEY[hZYn1
+IIX8SQb<_;;MDD75`fD9Zi2
+R1
+w1795793888
+8../UART_3/spi_controller.v
+F../UART_3/spi_controller.v
+!i122 0
+L0 1 98
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vsync_edge_det
+R2
+R3
+!i10b 1
+!s100 e==g5URc?UcY4PDZ_El`?0
+I4zicleRmGkcc1=Kz>zTZH1
+R1
+w1796024483
+8../UART_3/sync_edge_det.v
+F../UART_3/sync_edge_det.v
+!i122 0
+L0 1 26
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10

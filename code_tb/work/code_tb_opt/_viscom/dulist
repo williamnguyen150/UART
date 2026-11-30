@@ -1,0 +1,6 @@
+1 13 sync_edge_det 4 fast 42 e:/Quartus_Lite_Projects/UART/code_tb/work 0 0 131072 0 50 0
+1 14 spi_controller 4 fast 42 e:/Quartus_Lite_Projects/UART/code_tb/work 0 0 0 0 172 0
+1 21 apb_master_controller 4 fast 42 e:/Quartus_Lite_Projects/UART/code_tb/work 0 0 0 0 115 0
+1 15 apb_data_buffer 4 fast 42 e:/Quartus_Lite_Projects/UART/code_tb/work 0 0 0 0 166 0
+1 7 spi2apb 4 fast 42 e:/Quartus_Lite_Projects/UART/code_tb/work 0 0 0 0 209 0
+1 7 code_tb 4 fast 42 e:/Quartus_Lite_Projects/UART/code_tb/work 0 0 180224 0 690 0

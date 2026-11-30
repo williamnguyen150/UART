@@ -3,7 +3,8 @@ module sync_edge_det (
     input  wire rst_n,
     input  wire rx,
     output reg  stable_rx,
-    output wire fall_edge_rx
+    output wire fall_edge_rx, 
+    output wire rise_edge_rx
 );
     reg rx_ff1, rx_ff2;
 
@@ -19,6 +20,7 @@ module sync_edge_det (
         end
     end
 
-    // Phát hiện cạnh xuống (từ 1 xuống 0)
+    // Phát hiện cạnh xuống và lên
     assign fall_edge_rx = ~rx_ff2 & stable_rx;
+    assign rise_edge_rx = rx_ff2 & ~stable_rx;
 endmodule

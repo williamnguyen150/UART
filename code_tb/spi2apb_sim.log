@@ -1,0 +1,93 @@
+# ==================================================================
+#  BIEN DICH RTL VA TESTBENCH CHO MODULE spi2apb
+# ==================================================================
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 23:14:29 on Nov 30,2026
+# vlog -reportprogress 300 -lint -work work ../UART_3/sync_edge_det.v ../UART_3/apb_data_buffer.v ../UART_3/apb_master_controller.v ../UART_3/spi_controller.v ../UART_3/spi2apb.v code_tb.v 
+# ** Note: (vlog-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# -- Compiling module sync_edge_det
+# -- Compiling module apb_data_buffer
+# -- Compiling module apb_master_controller
+# -- Compiling module spi_controller
+# -- Compiling module spi2apb
+# -- Compiling module code_tb
+# 
+# Top level modules:
+# 	code_tb
+# End time: 23:14:29 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Altera Starter FPGA Edition-64 vopt 2025.2 Compiler 2025.05 May 31 2025
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# Start time: 23:14:30 on Nov 30,2026
+# vopt -reportprogress 300 "+acc" -work work code_tb -o code_tb_opt 
+# ** Note: (vopt-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# 
+# Top level modules:
+# 	code_tb
+# 
+# Analyzing design...
+# -- Loading module code_tb
+# -- Loading module spi2apb
+# -- Loading module sync_edge_det
+# -- Loading module spi_controller
+# -- Loading module apb_master_controller
+# -- Loading module apb_data_buffer
+# Optimizing 6 design-units (inlining 0/8 module instances):
+# -- Optimizing module code_tb(fast)
+# -- Optimizing module spi2apb(fast)
+# -- Optimizing module spi_controller(fast)
+# ** Note: (vopt-143) Recognized 1 FSM in module "spi_controller(fast)".
+# -- Optimizing module apb_data_buffer(fast)
+# -- Optimizing module apb_master_controller(fast)
+# ** Note: (vopt-143) Recognized 1 FSM in module "apb_master_controller(fast)".
+# -- Optimizing module sync_edge_det(fast)
+# Optimized design name is code_tb_opt
+# End time: 23:14:32 on Nov 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# ==================================================================
+#  BAT DAU MO PHONG
+# ==================================================================
+# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -quiet -lib work code_tb_opt 
+# Start time: 23:14:32 on Nov 30,2026
+# ==================================================================
+#  BAT DAU KIEM CHUNG MODULE spi2apb TU FILE spi2apb_vectors.txt
+# ==================================================================
+# PASS TC 1 | bits=56 | cmd=0x80 | APB=1 | MISO=0x00000000000000
+# PASS TC 2 | bits=56 | cmd=0x81 | APB=1 | MISO=0x00000000000001
+# PASS TC 3 | bits=56 | cmd=0x82 | APB=1 | MISO=0x00000000000000
+# PASS TC 4 | bits=56 | cmd=0x83 | APB=1 | MISO=0x00000000000000
+# PASS TC 5 | bits=56 | cmd=0x84 | APB=1 | MISO=0x00000000000001
+# PASS TC 6 | bits=56 | cmd=0x85 | APB=1 | MISO=0x00000000000000
+# PASS TC 7 | bits=56 | cmd=0x86 | APB=1 | MISO=0x00000000000000
+# PASS TC 8 | bits=56 | cmd=0x00 | APB=1 | MISO=0x00000000004100
+# PASS TC 9 | bits=56 | cmd=0x01 | APB=1 | MISO=0x00000000005a00
+# PASS TC10 | bits=56 | cmd=0x02 | APB=1 | MISO=0x00000000001f00
+# PASS TC11 | bits=56 | cmd=0x03 | APB=1 | MISO=0x00000000000000
+# PASS TC12 | bits=56 | cmd=0x04 | APB=1 | MISO=0x00000000000300
+# PASS TC13 | bits=56 | cmd=0x05 | APB=1 | MISO=0x00001234900d00
+# PASS TC14 | bits=56 | cmd=0x06 | APB=1 | MISO=0x00008765432100
+# PASS TC15 | bits=56 | cmd=0x87 | APB=1 | MISO=0x00000000000001
+# PASS TC16 | bits=56 | cmd=0x0f | APB=1 | MISO=0x00000000000001
+# PASS TC17 | bits=56 | cmd=0x95 | APB=0 | MISO=0x00000000000002
+# PASS TC18 | bits=56 | cmd=0x72 | APB=0 | MISO=0x00000000000002
+# PASS TC19 | bits=56 | cmd=0x05 | APB=1 | MISO=0x00000000900d00
+# PASS TC20 | bits=20 | cmd=0x80 | APB=0 | MISO=0x00000000000000
+# PASS TC21 | bits=47 | cmd=0x82 | APB=0 | MISO=0x00000000000000
+# PASS TC22 | bits=20 | cmd=0x01 | APB=1 | MISO=0x0000a000000000
+# PASS TC23 | bits=5 | cmd=0x01 | APB=0 | MISO=0x00000000000000
+# PASS TC24 | bits=56 | cmd=0x80 | APB=1 | MISO=0x00000000000000
+# PASS TC25 | bits=56 | cmd=0x00 | APB=1 | MISO=0x00000000005500
+# PASS TC26 | bits=56 | cmd=0x85 | APB=1 | MISO=0x00000000000000
+# PASS TC27 | bits=56 | cmd=0x05 | APB=1 | MISO=0x00001234567800
+# PASS TC28 | bits=56 | cmd=0x95 | APB=0 | MISO=0x00000000000002
+# PASS TC29 | bits=8 | cmd=0x01 | APB=1 | MISO=0x00000000000000
+# PASS TC30 | bits=9 | cmd=0x01 | APB=1 | MISO=0x00000000000000
+# PASS TC31 | bits=48 | cmd=0x80 | APB=1 | MISO=0x00000000000000
+# PASS TC32 | bits=56 | cmd=0x00 | APB=1 | MISO=0x00000000007700
+# ==================================================================
+#  TONG KET KIEM CHUNG spi2apb: PASS = 32 / 32 | FAIL = 0
+# ==================================================================
+# ** Note: $finish    : code_tb.v(354)
+#    Time: 702341 ns  Iteration: 0  Instance: /code_tb
+# Break in Module code_tb at code_tb.v line 354

@@ -1,0 +1,28 @@
+BEGIN 3:uart_if:fast__1:work
+    cts_n :  1:uart_ext_tx_pkg:fast:work
+    rx :  1:uart_ext_tx_pkg:fast:work
+    tx :  1:uart_ext_rx_pkg:fast:work
+END 
+BEGIN 3:uart_if:fast__2:work
+    tx :  1:tb_top:fast:work
+    irq :  1:tb_top:fast:work
+    cts_n :  1:tb_top:fast:work
+    rts_n :  1:tb_top:fast:work
+    rx :  1:tb_top:fast:work
+END 
+BEGIN 3:apb_if:fast__2:work
+    pwrite :  1:tb_top:fast:work
+    pstrb :  1:tb_top:fast:work
+    pready :  1:tb_top:fast:work
+    presetn :  1:tb_top:fast:work
+    prdata :  1:tb_top:fast:work
+    penable :  1:tb_top:fast:work
+    paddr :  1:tb_top:fast:work
+    pwdata :  1:tb_top:fast:work
+    pslverr :  1:tb_top:fast:work
+    psel :  1:tb_top:fast:work
+END 
+BEGIN 3:apb_if:fast__1:work
+    pclk :  1:apb_master_pkg:fast:work
+    presetn :  1:apb_master_pkg:fast:work
+END 

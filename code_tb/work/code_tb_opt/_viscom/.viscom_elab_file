@@ -1,0 +1,1 @@
+E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 541104 -reportprogress 300 +acc -work work code_tb -o code_tb_opt +__betafsm

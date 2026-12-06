@@ -1,0 +1,10 @@
+read_verilog build/rtl_synth/*.v
+hierarchy -check -top tt_um_hust_apb_uart
+synth -top tt_um_hust_apb_uart -flatten
+dfflibmap -liberty /home/icy/OpenSTA/test/sky130hd/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -D 20000 -liberty /home/icy/OpenSTA/test/sky130hd/sky130_fd_sc_hd__tt_025C_1v80.lib
+clean -purge
+stat -liberty /home/icy/OpenSTA/test/sky130hd/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr build/tt_um_hust_apb_uart_gl.v
+read_liberty -lib /home/icy/OpenSTA/test/sky130hd/sky130_fd_sc_hd__tt_025C_1v80.lib
+check -assert

@@ -1,0 +1,36 @@
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 15:47:48 on Dec 03,2026
+# vlog -reportprogress 300 -lint -work work ../UART_3/sync_edge_det.v ../UART_3/apb_data_buffer.v ../UART_3/apb_master_controller.v ../UART_3/spi_controller.v ../UART_3/spi2apb.v code_tb.v 
+# -- Compiling module sync_edge_det
+# -- Compiling module apb_data_buffer
+# -- Compiling module apb_master_controller
+# -- Compiling module spi_controller
+# -- Compiling module spi2apb
+# -- Compiling module code_tb
+# 
+# Top level modules:
+# 	code_tb
+# End time: 15:47:48 on Dec 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Error: Error: cannot find "/home/icy/intelFPGA/20.1/modelsim_ase/bin/../linux/vopt"
+# child process exited abnormally
+# Error in macro ./run_tb.do line 32
+# Error: cannot find "/home/icy/intelFPGA/20.1/modelsim_ase/bin/../linux/vopt"
+# child process exited abnormally
+#     while executing
+# "exec </dev/null /home/icy/intelFPGA/20.1/modelsim_ase/bin/vopt +acc -work work code_tb -o code_tb_opt"
+#     ("uplevel" body line 1)
+#     invoked from within
+# "uplevel 1 exec $redir $new [lrange $args 1 end]"
+#     (procedure "::unknown" line 47)
+#     invoked from within
+# "vopt +acc -work work code_tb -o code_tb_opt"
+vsim -c work.code_tb -do "run -all; quit -f" | tee my_spi2apb_sim.log
+# vsim -c work.code_tb -do "run -all; quit -f" | tee my_spi2apb_sim.log 
+# Start time: 15:49:45 on Dec 03,2026
+# ** Error (suppressible): (vsim-19) Failed to access library 'my_spi2apb_sim' at "my_spi2apb_sim".
+# No such file or directory. (errno = ENOENT)
+# Error loading design
+# End time: 15:49:45 on Dec 03,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+transcript file my_spi2apb_sim.log

@@ -1,0 +1,821 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/icy/Downloads/UART-main(2)/UART-main/public-tests
+vapb_data_buffer
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1796291960
+!i10b 1
+!s100 e1jNA?o0J^b6@hFW<E7L42
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IFB7_5DAMYOTG;PZHOSem^2
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+Z5 w1796056010
+8../UART_3/apb_data_buffer.v
+F../UART_3/apb_data_buffer.v
+!i122 3
+Z6 L0 1 85
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1796291960.000000
+!s107 ../UART_3/uart_tx.v|../UART_3/uart_tx_datapath.v|../UART_3/uart_tx_controller.v|../UART_3/uart_rx.v|../UART_3/uart_rx_controller.v|../UART_3/sync_edge_det.v|../UART_3/spi_controller.v|../UART_3/spi2apb.v|../UART_3/sipo_reg.v|../UART_3/parity_check.v|../UART_3/div_counter.v|../UART_3/counter.v|../UART_3/baud_counter.v|../UART_3/apb_uart.v|../UART_3/apb_slave.v|../UART_3/apb_regs.v|../UART_3/apb_master_controller.v|../UART_3/apb_data_buffer.v|
+Z9 !s90 -sv|-work|work|../UART_3/apb_data_buffer.v|../UART_3/apb_master_controller.v|../UART_3/apb_regs.v|../UART_3/apb_slave.v|../UART_3/apb_uart.v|../UART_3/baud_counter.v|../UART_3/counter.v|../UART_3/div_counter.v|../UART_3/parity_check.v|../UART_3/sipo_reg.v|../UART_3/spi2apb.v|../UART_3/spi_controller.v|../UART_3/sync_edge_det.v|../UART_3/uart_rx_controller.v|../UART_3/uart_rx.v|../UART_3/uart_tx_controller.v|../UART_3/uart_tx_datapath.v|../UART_3/uart_tx.v|
+!i113 1
+Z10 o-sv -work work
+Z11 tCvgOpt 0
+Yapb_if
+R1
+Z12 !s110 1796291586
+!i10b 1
+!s100 :FE9c7ikKYjA2`z8j6K^O0
+R3
+I2RgmQLAMgzXW;BQ`Zc@Lo0
+R4
+S1
+R0
+R5
+8tb/apb_if.sv
+Ftb/apb_if.sv
+!i122 0
+Z13 L0 3 0
+R7
+r1
+!s85 0
+31
+Z14 !s108 1796291586.000000
+Z15 !s107 tb/tests/t_p7_1.sv|tb/tests/t_p6_2.sv|tb/tests/t_p6_1.sv|tb/tests/t_p5_2.sv|tb/tests/t_p5_1.sv|tb/tests/t_p4_5.sv|tb/tests/t_p4_4.sv|tb/tests/t_p4_3.sv|tb/tests/t_p4_2.sv|tb/tests/t_p4_1.sv|tb/tests/t_p3_4.sv|tb/tests/t_p3_3.sv|tb/tests/t_p3_2.sv|tb/tests/t_p3_1.sv|tb/tests/t_p2_3.sv|tb/tests/t_p2_2.sv|tb/tests/t_p2_1.sv|tb/tests/t_p1_3.sv|tb/tests/t_p1_2.sv|tb/tests/t_p1_1.sv|tb/tests/h_lib.sv|tb/tb_top.sv|tb/checker.sv|tb/tests_pkg.sv|tb/coverage.sv|tb/scoreboard.sv|tb/uart_ext_rx.sv|tb/uart_ext_tx.sv|tb/reg_model.sv|tb/apb_master.sv|tb/uart_if.sv|tb/apb_if.sv|tb/tb_pkg.sv|
+Z16 !s90 -sv|-work|work|-f|files.f|
+!i113 1
+R10
+Z17 !s92 -sv -work work +incdir+tb
+R11
+vapb_master_controller
+R1
+R2
+!i10b 1
+!s100 LmUJlQ60Bg[Kz`QA6Go8@3
+R3
+I51[jXjnCKGaWU]m=JIz4@3
+R4
+S1
+R0
+R5
+8../UART_3/apb_master_controller.v
+F../UART_3/apb_master_controller.v
+!i122 3
+L0 1 63
+R7
+r1
+!s85 0
+31
+R8
+Z18 !s107 ../UART_3/uart_tx.v|../UART_3/uart_tx_datapath.v|../UART_3/uart_tx_controller.v|../UART_3/uart_rx.v|../UART_3/uart_rx_controller.v|../UART_3/sync_edge_det.v|../UART_3/spi_controller.v|../UART_3/spi2apb.v|../UART_3/sipo_reg.v|../UART_3/parity_check.v|../UART_3/div_counter.v|../UART_3/counter.v|../UART_3/baud_counter.v|../UART_3/apb_uart.v|../UART_3/apb_slave.v|../UART_3/apb_regs.v|../UART_3/apb_master_controller.v|../UART_3/apb_data_buffer.v|
+R9
+!i113 1
+R10
+R11
+Xapb_master_pkg
+Z19 !s115 apb_if
+R1
+Z20 DXx4 work 6 tb_pkg 0 22 :^KdUk1TnRNUCEYGzOb000
+R12
+!i10b 1
+!s100 of@mmVOf_fHT77[PM>2[o2
+R3
+IUEVIB:cWGGM7Gh0ik[n@:3
+VUEVIB:cWGGM7Gh0ik[n@:3
+S1
+R0
+R5
+8tb/apb_master.sv
+Ftb/apb_master.sv
+!i122 0
+L0 6 0
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+vapb_regs
+R1
+R2
+!i10b 1
+!s100 ERPaL?Zo6YC=?_IH1I<L<1
+R3
+If0k9Q;[;nnAW>eUCNLQ791
+R4
+S1
+R0
+R5
+8../UART_3/apb_regs.v
+F../UART_3/apb_regs.v
+!i122 3
+L0 1 255
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vapb_slave
+R1
+R2
+!i10b 1
+!s100 L]T<l<Rj`0e^XaY2765jz3
+R3
+IecfDcjdh@@YKcAe:=LXTb0
+R4
+S1
+R0
+R5
+8../UART_3/apb_slave.v
+F../UART_3/apb_slave.v
+!i122 3
+L0 1 74
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vapb_uart
+R1
+R2
+!i10b 1
+!s100 j<9g>:`D@^=Kl9Ne3eacg0
+R3
+InZ4_5k_Ee3JoN`objN:KV3
+R4
+S1
+R0
+R5
+8../UART_3/apb_uart.v
+F../UART_3/apb_uart.v
+!i122 3
+L0 1 62
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vbaud_counter
+R1
+R2
+!i10b 1
+!s100 _KoW94_Hb]7T3NXC@gABF2
+R3
+IC7MckooGjcz@6ogZ=5[H43
+R4
+S1
+R0
+R5
+8../UART_3/baud_counter.v
+F../UART_3/baud_counter.v
+!i122 3
+Z21 L0 1 25
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vcounter
+R1
+R2
+!i10b 1
+!s100 B_>3zQ?joSdFR38lZC9M:2
+R3
+IJ?_4@KH44c7[flnR42=?k1
+R4
+S1
+R0
+R5
+8../UART_3/counter.v
+F../UART_3/counter.v
+!i122 3
+R21
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+Xcoverage_pkg
+R1
+R20
+R12
+!i10b 1
+!s100 F8DT=V3JSYZBMj:lEOO4V1
+R3
+IO3KOVAz1<LC?3nITzI=oc0
+VO3KOVAz1<LC?3nITzI=oc0
+S1
+R0
+R5
+8tb/coverage.sv
+Ftb/coverage.sv
+!i122 0
+Z22 L0 4 0
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+vdiv_counter
+R1
+R2
+!i10b 1
+!s100 IMUO13bzjiCNg>Q2DFeX61
+R3
+IH^]0XVoz7U7kkJH]V2Sh50
+R4
+S1
+R0
+R5
+8../UART_3/div_counter.v
+F../UART_3/div_counter.v
+!i122 3
+L0 1 29
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vparity_check
+R1
+R2
+!i10b 1
+!s100 NLof1ZE@FO>[3d;jIGBJG0
+R3
+Ifjihim2eaX`P0EOFKMoJg3
+R4
+S1
+R0
+R5
+8../UART_3/parity_check.v
+F../UART_3/parity_check.v
+!i122 3
+L0 1 22
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+Xreg_model_pkg
+R1
+R20
+R12
+!i10b 1
+!s100 URMQVW1WO=bOFcm89jk2n0
+R3
+IaQo<dM;[oHl2m1Re]N?Ek1
+VaQo<dM;[oHl2m1Re]N?Ek1
+S1
+R0
+R5
+8tb/reg_model.sv
+Ftb/reg_model.sv
+!i122 0
+R22
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+Xscoreboard_pkg
+R1
+R20
+R12
+!i10b 1
+!s100 B[T<I45bX>7?NKJLn>d?:3
+R3
+IzH;aiJXYeJQR;aD]zgZQK1
+VzH;aiJXYeJQR;aD]zgZQK1
+S1
+R0
+R5
+8tb/scoreboard.sv
+Ftb/scoreboard.sv
+!i122 0
+R22
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+vsipo_reg
+R1
+R2
+!i10b 1
+!s100 ^L]HUBZEhXPC9kB:fg4i50
+R3
+IB9AQ738QQNX^HgD4:?O?h1
+R4
+S1
+R0
+R5
+8../UART_3/sipo_reg.v
+F../UART_3/sipo_reg.v
+!i122 3
+L0 1 15
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vspi2apb
+R1
+R2
+!i10b 1
+!s100 L9V8Nn?o@?L4K;h]8ToO[1
+R3
+IcZgLBijP@hXLfVaGgICeQ1
+R4
+S1
+R0
+R5
+8../UART_3/spi2apb.v
+F../UART_3/spi2apb.v
+!i122 3
+L0 1 158
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vspi_controller
+R1
+R2
+!i10b 1
+!s100 ]7][0a4QUD=bOFOGI5?JR1
+R3
+IAD8W>O9;8VFV7h>k@MVjU3
+R4
+S1
+R0
+R5
+8../UART_3/spi_controller.v
+F../UART_3/spi_controller.v
+!i122 3
+L0 1 98
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vsync_edge_det
+R1
+R2
+!i10b 1
+!s100 dA73;JeaHCH29n:X2oh4g1
+R3
+IRY0AFB:k=Y`CHJAb2Tkm>2
+R4
+S1
+R0
+R5
+8../UART_3/sync_edge_det.v
+F../UART_3/sync_edge_det.v
+!i122 3
+L0 1 26
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vtb_checker
+R1
+R20
+R12
+!i10b 1
+!s100 ?n;jbeA3hgdK][Zk3NUOU2
+R3
+IJd6lM?iSJ?U>MggelcW4L3
+R4
+S1
+R0
+R5
+8tb/checker.sv
+Ftb/checker.sv
+!i122 0
+L0 6 58
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+Xtb_pkg
+R1
+R12
+!i10b 1
+!s100 W`jMMJD_18:0SD=9c7hj13
+R3
+I:^KdUk1TnRNUCEYGzOb000
+V:^KdUk1TnRNUCEYGzOb000
+S1
+R0
+R5
+8tb/tb_pkg.sv
+Ftb/tb_pkg.sv
+!i122 0
+R13
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+vtb_top
+R1
+R20
+Z23 DXx4 work 14 apb_master_pkg 0 22 UEVIB:cWGGM7Gh0ik[n@:3
+Z24 DXx4 work 13 reg_model_pkg 0 22 aQo<dM;[oHl2m1Re]N?Ek1
+Z25 DXx4 work 15 uart_ext_tx_pkg 0 22 SPk[LK2Q`HazfBGCM?8mh0
+Z26 DXx4 work 15 uart_ext_rx_pkg 0 22 QCFoRSID]og7f6gPCWXYP0
+Z27 DXx4 work 14 scoreboard_pkg 0 22 zH;aiJXYeJQR;aD]zgZQK1
+Z28 DXx4 work 12 coverage_pkg 0 22 O3KOVAz1<LC?3nITzI=oc0
+DXx4 work 9 tests_pkg 0 22 lBGR^hJnod>M_;26WPi1C1
+!s110 1796291587
+!i10b 1
+!s100 ?2gj26d>?fC71k7VMhdaE0
+R3
+IWhoCWzFhKYXHnhD=ZO5R[1
+R4
+S1
+R0
+R5
+8tb/tb_top.sv
+Ftb/tb_top.sv
+!i122 0
+L0 5 47
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+Xtests_pkg
+Z29 !s115 uart_if
+R19
+R1
+R20
+R23
+R24
+R25
+R26
+R27
+R28
+R12
+!i10b 1
+!s100 :E>=ol^FiaG4ThP@PU:U11
+R3
+IlBGR^hJnod>M_;26WPi1C1
+VlBGR^hJnod>M_;26WPi1C1
+S1
+R0
+R5
+8tb/tests_pkg.sv
+Ftb/tests_pkg.sv
+Ftb/tests/h_lib.sv
+Ftb/tests/t_p1_1.sv
+Ftb/tests/t_p1_2.sv
+Ftb/tests/t_p1_3.sv
+Ftb/tests/t_p2_1.sv
+Ftb/tests/t_p2_2.sv
+Ftb/tests/t_p2_3.sv
+Ftb/tests/t_p3_1.sv
+Ftb/tests/t_p3_2.sv
+Ftb/tests/t_p3_3.sv
+Ftb/tests/t_p3_4.sv
+Ftb/tests/t_p4_1.sv
+Ftb/tests/t_p4_2.sv
+Ftb/tests/t_p4_3.sv
+Ftb/tests/t_p4_4.sv
+Ftb/tests/t_p4_5.sv
+Ftb/tests/t_p5_1.sv
+Ftb/tests/t_p5_2.sv
+Ftb/tests/t_p6_1.sv
+Ftb/tests/t_p6_2.sv
+Ftb/tests/t_p7_1.sv
+!i122 0
+R22
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+vtx_datapath
+R1
+R2
+!i10b 1
+!s100 G>_0^4KXU_n^0SIcZGYeQ3
+R3
+IfQWP>DU<1QH[?Dc]<]2OB2
+R4
+S1
+R0
+R5
+8../UART_3/uart_tx_datapath.v
+F../UART_3/uart_tx_datapath.v
+!i122 3
+L0 1 54
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vtx_fsm
+R1
+R2
+!i10b 1
+!s100 OkTBIPU9J>43DANEM[6JR0
+R3
+IUNfmT4?Q3Z?^4f9IgOCWQ0
+R4
+S1
+R0
+w1796290939
+8../UART_3/uart_tx_controller.v
+F../UART_3/uart_tx_controller.v
+!i122 3
+L0 1 94
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+Xuart_ext_rx_pkg
+R29
+R1
+R20
+R12
+!i10b 1
+!s100 cUYNLVf]hT2QhGL`jK[fg0
+R3
+IQCFoRSID]og7f6gPCWXYP0
+VQCFoRSID]og7f6gPCWXYP0
+S1
+R0
+R5
+8tb/uart_ext_rx.sv
+Ftb/uart_ext_rx.sv
+!i122 0
+L0 5 0
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+Xuart_ext_tx_pkg
+R29
+R1
+R20
+R12
+!i10b 1
+!s100 EeVon[[;NKoNPh3hHGG;63
+R3
+ISPk[LK2Q`HazfBGCM?8mh0
+VSPk[LK2Q`HazfBGCM?8mh0
+S1
+R0
+R5
+8tb/uart_ext_tx.sv
+Ftb/uart_ext_tx.sv
+!i122 0
+R22
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+Yuart_if
+R1
+R12
+!i10b 1
+!s100 Wgk4hdSN3T;h8bh_=mSE61
+R3
+IkzSTHR]^1DLLY?7<a<:WP0
+R4
+S1
+R0
+R5
+8tb/uart_if.sv
+Ftb/uart_if.sv
+!i122 0
+R13
+R7
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R10
+R17
+R11
+vuart_rx
+R1
+R2
+!i10b 1
+!s100 9Z=7GTjmNk]`bEFF=8^9z2
+R3
+Ich49QOKbzEA@F6C`:7`LZ3
+R4
+S1
+R0
+R5
+8../UART_3/uart_rx.v
+F../UART_3/uart_rx.v
+!i122 3
+L0 1 135
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vuart_rx_controller
+R1
+R2
+!i10b 1
+!s100 Iko;A8A3]WS]ZaVM3?II>2
+R3
+Ib>cU=Z:V495FZln1jQ`9z3
+R4
+S1
+R0
+R5
+8../UART_3/uart_rx_controller.v
+F../UART_3/uart_rx_controller.v
+!i122 3
+L0 1 116
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11
+vuart_tx
+R1
+R2
+!i10b 1
+!s100 Wz[fTk4[ooP__aGIi_K8h1
+R3
+Ic2aaN;SMV9UOO=^8W6D?:2
+R4
+S1
+R0
+R5
+8../UART_3/uart_tx.v
+F../UART_3/uart_tx.v
+!i122 3
+R6
+R7
+r1
+!s85 0
+31
+R8
+R18
+R9
+!i113 1
+R10
+R11

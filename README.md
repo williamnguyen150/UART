@@ -110,11 +110,18 @@ ModelSim / Questa example:
   - Consider removing or gating testbench-only constructs (initial, $display, $dumpfile)
 - Baud-rate generation uses counters; ensure clock frequencies and divisors fit your target clock.
 
-## Verification tips
+## Using Yosys synthesis to translate rtl -> gate level
+- Follow Verilog-2005 standard
+- Using provided structure for async reset to map successfully
 
-- Use PREADY to model wait states and verify that masters retry transactions until PREADY=1.
-- Simulate UART with oversampling or mid-bit sampling to exercise receiver robustness.
-- Create fuzz tests or randomized APB sequences to verify corner cases (PSEL toggling, short transfers).
+
+## OpenSTA for timing analize
+Needing:
+- Gate-level design from Yosys
+- cnnstraint.sdc for creating clock and input/output constraint of the system that doesn't show in rtl
+- sky130_fd_sc_hd__tt_025C_1v80.lib for sky130's standard cell characteristic (timing, power, area,...)
+
+
 
 ## Contact / Author
 

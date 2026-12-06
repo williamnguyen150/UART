@@ -1,0 +1,5 @@
+# do run_tb.do
+# ../UART_3
+# code_tb.v
+# spi2apb_sim.log
+# 0

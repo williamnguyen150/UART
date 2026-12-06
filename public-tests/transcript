@@ -1,0 +1,16 @@
+# vsim -c -quiet -lib work tb_top "+TEST=P1.1" "+SEED=1" -suppress 2685,2718,3053 -do "onfinish stop; run -all; quit -f" 
+# Start time: 16:59:33 on Dec 03,2026
+# ** Warning: (vsim-8311) System Verilog assertions are supported only in Questasim.
+# ** Warning: (vsim-3722) ../UART_3/uart_tx.v(29): [TFMPC] - Missing connection for port 'rise_edge_rx'.
+# ** Warning: (vsim-3722) ../UART_3/uart_rx.v(59): [TFMPC] - Missing connection for port 'rise_edge_rx'.
+# onfinish stop
+#  run -all
+# SEED 1 TEST P1.1
+# PASS P1.1 checks=49 errors=0
+# ** Note: $finish    : tb/tb_pkg.sv(185)
+#    Time: 440 ns  Iteration: 1  Instance: /tb_top
+# Break in Task report at tb/tb_pkg.sv line 185
+# Stopped at tb/tb_pkg.sv line 185
+#  quit -f
+# End time: 16:59:33 on Dec 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 3

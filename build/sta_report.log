@@ -1,0 +1,138 @@
+OpenSTA 3.2.0 7719ec8134 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning 168: sta.tcl line 1, unknown field nets.
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _1498_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.150    0.000    0.000   clock clk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            4.000    4.000 ^ input external delay
+   202    0.727    3.472    2.376    6.376 ^ rst_n (in)
+                   3.472    0.000    6.376 ^ _1498_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                     6.376   data arrival time
+
+                   0.150    0.000    0.000   clock clk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            0.250    0.250   clock uncertainty
+                            0.000    0.250   clock reconvergence pessimism
+                                     0.250 ^ _1498_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                            1.262    1.512   library removal time
+                                     1.512   data required time
+---------------------------------------------------------------------------------
+                                     1.512   data required time
+                                    -6.376   data arrival time
+---------------------------------------------------------------------------------
+                                     4.864   slack (MET)
+
+
+Startpoint: _1533_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1531_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.150    0.000    0.000   clock clk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                   0.150    0.000    0.000 ^ _1533_/CLK (sky130_fd_sc_hd__dfstp_2)
+     1    0.002    0.021    0.388    0.388 v _1533_/Q (sky130_fd_sc_hd__dfstp_2)
+                   0.021    0.000    0.388 v _1531_/D (sky130_fd_sc_hd__dfstp_2)
+                                     0.388   data arrival time
+
+                   0.150    0.000    0.000   clock clk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            0.250    0.250   clock uncertainty
+                            0.000    0.250   clock reconvergence pessimism
+                                     0.250 ^ _1531_/CLK (sky130_fd_sc_hd__dfstp_2)
+                            0.023    0.273   library hold time
+                                     0.273   data required time
+---------------------------------------------------------------------------------
+                                     0.273   data required time
+                                    -0.388   data arrival time
+---------------------------------------------------------------------------------
+                                     0.115   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _1498_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.150    0.000    0.000   clock clk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            4.000    4.000 ^ input external delay
+   202    0.727    3.472    2.376    6.376 ^ rst_n (in)
+                   3.472    0.000    6.376 ^ _1498_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                                     6.376   data arrival time
+
+                   0.150   20.000   20.000   clock clk (rise edge)
+                            0.000   20.000   clock network delay (ideal)
+                           -0.250   19.750   clock uncertainty
+                            0.000   19.750   clock reconvergence pessimism
+                                    19.750 ^ _1498_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                           -0.627   19.123   library recovery time
+                                    19.123   data required time
+---------------------------------------------------------------------------------
+                                    19.123   data required time
+                                    -6.376   data arrival time
+---------------------------------------------------------------------------------
+                                    12.746   slack (MET)
+
+
+Startpoint: _1661_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: uo_out[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.150    0.000    0.000   clock clk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                   0.150    0.000    0.000 ^ _1661_/CLK (sky130_fd_sc_hd__dfrtp_1)
+    14    0.030    0.157    0.507    0.507 v _1661_/Q (sky130_fd_sc_hd__dfrtp_1)
+                   0.157    0.000    0.507 v _0763_/B (sky130_fd_sc_hd__xnor2_1)
+     4    0.008    0.234    0.257    0.764 ^ _0763_/Y (sky130_fd_sc_hd__xnor2_1)
+                   0.234    0.000    0.764 ^ _0961_/A1 (sky130_fd_sc_hd__mux2i_1)
+     1    0.004    0.088    0.125    0.889 v _0961_/Y (sky130_fd_sc_hd__mux2i_1)
+                   0.088    0.000    0.889 v _0962_/B (sky130_fd_sc_hd__xnor2_1)
+     1    0.002    0.046    0.132    1.021 v _0962_/Y (sky130_fd_sc_hd__xnor2_1)
+                   0.046    0.000    1.021 v _0963_/B1 (sky130_fd_sc_hd__a21oi_1)
+     1    0.002    0.085    0.093    1.114 ^ _0963_/Y (sky130_fd_sc_hd__a21oi_1)
+                   0.085    0.000    1.114 ^ _0964_/B1 (sky130_fd_sc_hd__o21ai_0)
+     1    0.002    0.057    0.080    1.194 v _0964_/Y (sky130_fd_sc_hd__o21ai_0)
+                   0.057    0.000    1.194 v _0965_/B1 (sky130_fd_sc_hd__a211oi_1)
+     5    0.011    0.426    0.388    1.583 ^ _0965_/Y (sky130_fd_sc_hd__a211oi_1)
+                   0.426    0.000    1.583 ^ _0966_/B (sky130_fd_sc_hd__nand2_1)
+     1    0.002    0.075    0.092    1.675 v _0966_/Y (sky130_fd_sc_hd__nand2_1)
+                   0.075    0.000    1.675 v _0969_/B (sky130_fd_sc_hd__nand3_1)
+     1    0.002    0.058    0.086    1.761 ^ _0969_/Y (sky130_fd_sc_hd__nand3_1)
+                   0.058    0.000    1.761 ^ _0971_/B (sky130_fd_sc_hd__nand3_1)
+     1    0.050    0.489    0.398    2.159 v _0971_/Y (sky130_fd_sc_hd__nand3_1)
+                   0.489    0.000    2.159 v uo_out[0] (out)
+                                     2.159   data arrival time
+
+                   0.150   20.000   20.000   clock clk (rise edge)
+                            0.000   20.000   clock network delay (ideal)
+                           -0.250   19.750   clock uncertainty
+                            0.000   19.750   clock reconvergence pessimism
+                           -4.000   15.750   output external delay
+                                    15.750   data required time
+---------------------------------------------------------------------------------
+                                    15.750   data required time
+                                    -2.159   data arrival time
+---------------------------------------------------------------------------------
+                                    13.591   slack (MET)
+
+
+wns max 0.00
+tns max 0.00

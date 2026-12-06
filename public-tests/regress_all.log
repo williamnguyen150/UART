@@ -1,10 +1,10 @@
 # ==================================================================
-#  BAT DAU BIEN DICH RTL VA TESTBENCH (FILES_F = files_hidden.f)
+#  BAT DAU BIEN DICH RTL VA TESTBENCH (FILES_F = files.f)
 # ==================================================================
-# ../UART_3/apb_data_buffer.v ../UART_3/apb_master_controller.v ../UART_3/apb_regs.v ../UART_3/apb_slave.v ../UART_3/apb_uart.v ../UART_3/baud_counter.v ../UART_3/counter.v ../UART_3/div_counter.v ../UART_3/parity_check.v ../UART_3/sipo_reg.v ../UART_3/spi2apb.v ../UART_3/spi_controller.v ../UART_3/sync_edge_det.v ../UART_3/uart_rx.v ../UART_3/uart_rx_controller.v ../UART_3/uart_tx.v ../UART_3/uart_tx_controller.v ../UART_3/uart_tx_datapath.v
+# ../UART_3/apb_regs.v ../UART_3/apb_slave.v ../UART_3/apb_uart.v ../UART_3/baud_counter.v ../UART_3/counter.v ../UART_3/div_counter.v ../UART_3/parity_check.v ../UART_3/sipo_reg.v ../UART_3/sync_edge_det.v ../UART_3/uart_rx.v ../UART_3/uart_rx_controller.v ../UART_3/uart_tx.v ../UART_3/uart_tx_controller.v ../UART_3/uart_tx_datapath.v
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
-# Start time: 22:08:49 on Dec 18,2026
-# vlog -reportprogress 300 -sv -mfcu -lint -work work -f files_hidden.f ../UART_3/apb_data_buffer.v ../UART_3/apb_master_controller.v ../UART_3/apb_regs.v ../UART_3/apb_slave.v ../UART_3/apb_uart.v ../UART_3/baud_counter.v ../UART_3/counter.v ../UART_3/div_counter.v ../UART_3/parity_check.v ../UART_3/sipo_reg.v ../UART_3/spi2apb.v ../UART_3/spi_controller.v ../UART_3/sync_edge_det.v ../UART_3/uart_rx.v ../UART_3/uart_rx_controller.v ../UART_3/uart_tx.v ../UART_3/uart_tx_controller.v ../UART_3/uart_tx_datapath.v 
+# Start time: 16:09:52 on Nov 25,2026
+# vlog -reportprogress 300 -sv -mfcu -lint -work work -f files.f ../UART_3/apb_regs.v ../UART_3/apb_slave.v ../UART_3/apb_uart.v ../UART_3/baud_counter.v ../UART_3/counter.v ../UART_3/div_counter.v ../UART_3/parity_check.v ../UART_3/sipo_reg.v ../UART_3/sync_edge_det.v ../UART_3/uart_rx.v ../UART_3/uart_rx_controller.v ../UART_3/uart_tx.v ../UART_3/uart_tx_controller.v ../UART_3/uart_tx_datapath.v 
 # ** Note: (vlog-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # -- Compiling package tb_pkg
 # -- Compiling interface apb_if
@@ -16,6 +16,7 @@
 # -- Compiling package uart_ext_rx_pkg
 # -- Compiling package scoreboard_pkg
 # -- Compiling package coverage_pkg
+# -- Compiling package tests_pkg
 # -- Importing package apb_master_pkg
 # -- Importing package reg_model_pkg
 # -- Importing package uart_ext_tx_pkg
@@ -24,8 +25,7 @@
 # -- Importing package coverage_pkg
 # -- Compiling module tb_checker
 # -- Compiling module tb_top
-# -- Compiling module apb_data_buffer
-# -- Compiling module apb_master_controller
+# -- Importing package tests_pkg
 # -- Compiling module apb_regs
 # -- Compiling module apb_slave
 # -- Compiling module apb_uart
@@ -34,8 +34,6 @@
 # -- Compiling module div_counter
 # -- Compiling module parity_check
 # -- Compiling module sipo_reg
-# -- Compiling module spi2apb
-# -- Compiling module spi_controller
 # -- Compiling module sync_edge_det
 # -- Compiling module uart_rx
 # -- Compiling module uart_rx_controller
@@ -45,12 +43,11 @@
 # 
 # Top level modules:
 # 	tb_top
-# 	spi2apb
-# End time: 22:08:51 on Dec 18,2026, Elapsed time: 0:00:02
+# End time: 16:09:53 on Nov 25,2026, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # Questa Altera Starter FPGA Edition-64 vopt 2025.2 Compiler 2025.05 May 31 2025
 # ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
-# Start time: 22:08:53 on Dec 18,2026
+# Start time: 16:09:54 on Nov 25,2026
 # vopt -reportprogress 300 "+acc" -work work tb_top -o tb_top_opt -suppress 2685,2718 
 # ** Note: (vopt-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # 
@@ -60,6 +57,7 @@
 # Analyzing design...
 # -- Loading module tb_top
 # -- Importing package tb_pkg
+# -- Importing package tests_pkg
 # -- Importing package apb_master_pkg
 # -- Importing package reg_model_pkg
 # -- Importing package uart_ext_tx_pkg
@@ -84,7 +82,21 @@
 # -- Loading module uart_rx_controller
 # -- Loading module tb_checker
 # Optimizing 28 design-units (inlining 0/20 module instances):
+# -- Optimizing package tb_pkg(fast)
+# -- Optimizing package apb_master_pkg(fast)
+# -- Optimizing package reg_model_pkg(fast)
+# -- Optimizing package uart_ext_tx_pkg(fast)
+# -- Optimizing package uart_ext_rx_pkg(fast)
+# -- Optimizing package scoreboard_pkg(fast)
 # -- Optimizing package coverage_pkg(fast)
+# -- Optimizing package tests_pkg(fast)
+# -- Optimizing module apb_regs(fast)
+# -- Optimizing module tb_checker(fast)
+# -- Optimizing module uart_rx_controller(fast)
+# ** Note: (vopt-143) Recognized 1 FSM in module "uart_rx_controller(fast)".
+# -- Optimizing module uart_rx(fast)
+# -- Optimizing module tx_fsm(fast)
+# ** Note: (vopt-143) Recognized 1 FSM in module "tx_fsm(fast)".
 # -- Optimizing module apb_slave(fast)
 # -- Optimizing interface apb_if(fast__2)
 # -- Optimizing module apb_uart(fast)
@@ -93,1852 +105,311 @@
 # -- Optimizing module tb_top(fast)
 # -- Optimizing module div_counter(fast)
 # -- Optimizing module parity_check(fast)
-# -- Optimizing module sync_edge_det(fast)
 # -- Optimizing module counter(fast)
 # -- Optimizing module baud_counter(fast)
+# -- Optimizing module sync_edge_det(fast)
 # -- Optimizing module sipo_reg(fast)
 # -- Optimizing interface uart_if(fast__2)
 # -- Optimizing interface uart_if(fast)
 # -- Optimizing interface apb_if(fast)
-# -- Optimizing package tb_pkg(fast)
-# -- Optimizing package apb_master_pkg(fast)
-# -- Optimizing package reg_model_pkg(fast)
-# -- Optimizing package uart_ext_tx_pkg(fast)
-# -- Optimizing package uart_ext_rx_pkg(fast)
-# -- Optimizing package scoreboard_pkg(fast)
-# -- Optimizing module apb_regs(fast)
-# -- Optimizing module tb_checker(fast)
-# -- Optimizing module uart_rx_controller(fast)
-# ** Note: (vopt-143) Recognized 1 FSM in module "uart_rx_controller(fast)".
-# -- Optimizing module uart_rx(fast)
-# -- Optimizing module tx_fsm(fast)
-# ** Note: (vopt-143) Recognized 1 FSM in module "tx_fsm(fast)".
 # Optimized design name is tb_top_opt
-# End time: 22:08:57 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 1, Suppressed Warnings: 4
-# file1bf34e00
-# P1.1 P1.2 P1.3 P2.1 P2.2 P2.3 P3.1 P3.2 P3.3 P3.4 P4.1 P4.2 P4.3 P4.4 P4.5 P5.1 P5.2 P6.1 P6.2 P7.1 H1.01 H1.02 H1.03 H1.04 H1.05 H1.06 H1.07 H1.08 H1.09 H1.10 H1.11 H1.12 H2.01 H2.02 H2.03 H2.04 H2.05 H2.06 H2.07 H2.08 H2.09 H2.10 H3.01 H3.02 H3.03 H3.04 H3.05 H3.06 H3.07 H3.08 H3.09 H3.10 H3.11 H3.12 H3.13 H3.14 H3.15 H3.16 H3.17 H3.18 H3.19 H3.20 H3.21 H3.22 H3.23 H3.24 H3.25 H3.26 H3.27 H3.28 H3.29 H3.30 H4.01 H4.02 H4.03 H4.04 H4.05 H4.06 H4.07 H4.08 H4.09 H4.10 H4.11 H4.12 H4.13 H4.14 H4.15 H4.16 H4.17 H4.18 H4.19 H4.20 H4.21 H4.22 H4.23 H4.24 H4.25 H4.26 H4.27 H4.28 H4.29 H4.30 H4.31 H4.32 H4.33 H4.34 H4.35 H4.36 H5.01 H5.02 H5.03 H5.04 H5.05 H5.06 H5.07 H5.08 H6.01 H6.02 H6.03 H6.04 H6.05 H6.06 H6.07 H6.08 H7.01 H7.02 H7.03 H7.04 {}
-# 128
+# End time: 16:09:55 on Nov 25,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# file1cf36c70
+# P1.1 P1.2 P1.3 P2.1 P2.2 P2.3 P3.1 P3.2 P3.3 P3.4 P4.1 P4.2 P4.3 P4.4 P4.5 P5.1 P5.2 P6.1 P6.2 P7.1 {}
+# 20
 # 0
 # 0
 # ==================================================================
-#  TIM THAY 128 TESTCASE TRONG suites/all.txt (SEED = 1)
+#  TIM THAY 20 TESTCASE TRONG suites/public.txt (SEED = 1)
 # ==================================================================
 # 0
 # 
 # ------------------------------------------------------------------
-# [1/128] RUNNING TEST: P1.1 (SEED=1)
+# [1/20] RUNNING TEST: P1.1 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P1.1" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:08:58 on Dec 18,2026
+# Start time: 16:09:56 on Nov 25,2026
 # SEED 1 TEST P1.1
 # PASS P1.1 checks=49 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 440 ns  Iteration: 1  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:09:11 on Dec 18,2026, Elapsed time: 0:00:13
+# End time: 16:10:00 on Nov 25,2026, Elapsed time: 0:00:04
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [2/128] RUNNING TEST: P1.2 (SEED=1)
+# [2/20] RUNNING TEST: P1.2 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P1.2" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:09:12 on Dec 18,2026
+# Start time: 16:10:00 on Nov 25,2026
 # SEED 1 TEST P1.2
 # PASS P1.2 checks=28 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 700 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:09:19 on Dec 18,2026, Elapsed time: 0:00:07
+# End time: 16:10:04 on Nov 25,2026, Elapsed time: 0:00:04
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [3/128] RUNNING TEST: P1.3 (SEED=1)
+# [3/20] RUNNING TEST: P1.3 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P1.3" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:09:19 on Dec 18,2026
+# Start time: 16:10:05 on Nov 25,2026
 # SEED 1 TEST P1.3
 # PASS P1.3 checks=164 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 4380 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:09:27 on Dec 18,2026, Elapsed time: 0:00:08
+# End time: 16:10:08 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [4/128] RUNNING TEST: P2.1 (SEED=1)
+# [4/20] RUNNING TEST: P2.1 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P2.1" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:09:27 on Dec 18,2026
+# Start time: 16:10:08 on Nov 25,2026
 # SEED 1 TEST P2.1
 # PASS P2.1 checks=66 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 1980 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:09:37 on Dec 18,2026, Elapsed time: 0:00:10
+# End time: 16:10:11 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [5/128] RUNNING TEST: P2.2 (SEED=1)
+# [5/20] RUNNING TEST: P2.2 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P2.2" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:09:37 on Dec 18,2026
+# Start time: 16:10:12 on Nov 25,2026
 # SEED 1 TEST P2.2
 # PASS P2.2 checks=156276 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 8334166667 ps  Iteration: 0  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:09:58 on Dec 18,2026, Elapsed time: 0:00:21
+# End time: 16:10:21 on Nov 25,2026, Elapsed time: 0:00:09
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [6/128] RUNNING TEST: P2.3 (SEED=1)
+# [6/20] RUNNING TEST: P2.3 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P2.3" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:09:59 on Dec 18,2026
+# Start time: 16:10:21 on Nov 25,2026
 # SEED 1 TEST P2.3
 # PASS P2.3 checks=56 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 1660 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:10:07 on Dec 18,2026, Elapsed time: 0:00:08
+# End time: 16:10:24 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [7/128] RUNNING TEST: P3.1 (SEED=1)
+# [7/20] RUNNING TEST: P3.1 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P3.1" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:10:07 on Dec 18,2026
+# Start time: 16:10:24 on Nov 25,2026
 # SEED 1 TEST P3.1
 # PASS P3.1 checks=20598 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 653026667 ps  Iteration: 0  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:10:16 on Dec 18,2026, Elapsed time: 0:00:09
+# End time: 16:10:28 on Nov 25,2026, Elapsed time: 0:00:04
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [8/128] RUNNING TEST: P3.2 (SEED=1)
+# [8/20] RUNNING TEST: P3.2 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P3.2" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:10:16 on Dec 18,2026
+# Start time: 16:10:28 on Nov 25,2026
 # SEED 1 TEST P3.2
 # PASS P3.2 checks=6875 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 183260 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:10:23 on Dec 18,2026, Elapsed time: 0:00:07
+# End time: 16:10:32 on Nov 25,2026, Elapsed time: 0:00:04
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [9/128] RUNNING TEST: P3.3 (SEED=1)
+# [9/20] RUNNING TEST: P3.3 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P3.3" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:10:24 on Dec 18,2026
+# Start time: 16:10:32 on Nov 25,2026
 # SEED 1 TEST P3.3
 # PASS P3.3 checks=5413 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 348300 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:10:32 on Dec 18,2026, Elapsed time: 0:00:08
+# End time: 16:10:35 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [10/128] RUNNING TEST: P3.4 (SEED=1)
+# [10/20] RUNNING TEST: P3.4 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P3.4" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:10:32 on Dec 18,2026
+# Start time: 16:10:36 on Nov 25,2026
 # SEED 1 TEST P3.4
 # PASS P3.4 checks=3295 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 1494420 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:10:41 on Dec 18,2026, Elapsed time: 0:00:09
+# End time: 16:10:39 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [11/128] RUNNING TEST: P4.1 (SEED=1)
+# [11/20] RUNNING TEST: P4.1 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P4.1" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:10:41 on Dec 18,2026
+# Start time: 16:10:39 on Nov 25,2026
 # SEED 1 TEST P4.1
 # PASS P4.1 checks=160 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 724100 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:10:49 on Dec 18,2026, Elapsed time: 0:00:08
+# End time: 16:10:42 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [12/128] RUNNING TEST: P4.2 (SEED=1)
+# [12/20] RUNNING TEST: P4.2 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P4.2" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:10:49 on Dec 18,2026
+# Start time: 16:10:43 on Nov 25,2026
 # SEED 1 TEST P4.2
 # PASS P4.2 checks=36 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 310820 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:10:56 on Dec 18,2026, Elapsed time: 0:00:07
+# End time: 16:10:46 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [13/128] RUNNING TEST: P4.3 (SEED=1)
+# [13/20] RUNNING TEST: P4.3 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P4.3" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:10:56 on Dec 18,2026
+# Start time: 16:10:46 on Nov 25,2026
 # SEED 1 TEST P4.3
 # PASS P4.3 checks=72 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 418220 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:11:04 on Dec 18,2026, Elapsed time: 0:00:08
+# End time: 16:10:49 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [14/128] RUNNING TEST: P4.4 (SEED=1)
+# [14/20] RUNNING TEST: P4.4 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P4.4" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:11:05 on Dec 18,2026
+# Start time: 16:10:50 on Nov 25,2026
 # SEED 1 TEST P4.4
 # PASS P4.4 checks=104 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 609740 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:11:11 on Dec 18,2026, Elapsed time: 0:00:06
+# End time: 16:10:53 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [15/128] RUNNING TEST: P4.5 (SEED=1)
+# [15/20] RUNNING TEST: P4.5 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P4.5" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:11:12 on Dec 18,2026
+# Start time: 16:10:53 on Nov 25,2026
 # SEED 1 TEST P4.5
 # PASS P4.5 checks=46 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 374540 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:11:19 on Dec 18,2026, Elapsed time: 0:00:07
+# End time: 16:10:56 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [16/128] RUNNING TEST: P5.1 (SEED=1)
+# [16/20] RUNNING TEST: P5.1 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P5.1" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:11:20 on Dec 18,2026
+# Start time: 16:10:56 on Nov 25,2026
 # SEED 1 TEST P5.1
 # PASS P5.1 checks=34 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 278620 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:11:27 on Dec 18,2026, Elapsed time: 0:00:07
+# End time: 16:11:00 on Nov 25,2026, Elapsed time: 0:00:04
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [17/128] RUNNING TEST: P5.2 (SEED=1)
+# [17/20] RUNNING TEST: P5.2 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P5.2" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:11:27 on Dec 18,2026
+# Start time: 16:11:00 on Nov 25,2026
 # SEED 1 TEST P5.2
 # PASS P5.2 checks=15 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 87461 ns  Iteration: 0  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:11:34 on Dec 18,2026, Elapsed time: 0:00:07
+# End time: 16:11:03 on Nov 25,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [18/128] RUNNING TEST: P6.1 (SEED=1)
+# [18/20] RUNNING TEST: P6.1 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P6.1" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:11:35 on Dec 18,2026
+# Start time: 16:11:04 on Nov 25,2026
 # SEED 1 TEST P6.1
 # PASS P6.1 checks=39082 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 1042661 ns  Iteration: 0  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:11:44 on Dec 18,2026, Elapsed time: 0:00:09
+# End time: 16:11:08 on Nov 25,2026, Elapsed time: 0:00:04
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [19/128] RUNNING TEST: P6.2 (SEED=1)
+# [19/20] RUNNING TEST: P6.2 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P6.2" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:11:45 on Dec 18,2026
+# Start time: 16:11:08 on Nov 25,2026
 # SEED 1 TEST P6.2
 # PASS P6.2 checks=3312 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 88460 ns  Iteration: 2  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:11:51 on Dec 18,2026, Elapsed time: 0:00:06
+# End time: 16:11:12 on Nov 25,2026, Elapsed time: 0:00:04
 # Errors: 0, Warnings: 0
 # 
 # ------------------------------------------------------------------
-# [20/128] RUNNING TEST: P7.1 (SEED=1)
+# [20/20] RUNNING TEST: P7.1 (SEED=1)
 # ------------------------------------------------------------------
 # ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -c -quiet -lib work tb_top_opt "+TEST=P7.1" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:11:52 on Dec 18,2026
+# Start time: 16:11:12 on Nov 25,2026
 # SEED 1 TEST P7.1
 # PASS P7.1 checks=327595 errors=0
 # ** Note: $finish    : tb/tb_pkg.sv(185)
 #    Time: 9694866667 ps  Iteration: 0  Instance: /tb_top
 # Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:12:36 on Dec 18,2026, Elapsed time: 0:00:44
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [21/128] RUNNING TEST: H1.01 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.01" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:12:36 on Dec 18,2026
-# SEED 1 TEST H1.01
-# PASS H1.01 checks=3330 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2267260 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:12:44 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [22/128] RUNNING TEST: H1.02 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.02" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:12:44 on Dec 18,2026
-# SEED 1 TEST H1.02
-# PASS H1.02 checks=144 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 5420 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:12:51 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [23/128] RUNNING TEST: H1.03 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.03" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:12:52 on Dec 18,2026
-# SEED 1 TEST H1.03
-# PASS H1.03 checks=768 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 20620 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:12:58 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [24/128] RUNNING TEST: H1.04 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.04" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:12:59 on Dec 18,2026
-# SEED 1 TEST H1.04
-# PASS H1.04 checks=1200 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 32140 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:05 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [25/128] RUNNING TEST: H1.05 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.05" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:05 on Dec 18,2026
-# SEED 1 TEST H1.05
-# PASS H1.05 checks=126 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 3500 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:12 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [26/128] RUNNING TEST: H1.06 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.06" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:13 on Dec 18,2026
-# SEED 1 TEST H1.06
-# PASS H1.06 checks=3286 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 87900 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:19 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [27/128] RUNNING TEST: H1.07 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.07" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:20 on Dec 18,2026
-# SEED 1 TEST H1.07
-# PASS H1.07 checks=302 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 8220 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:26 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [28/128] RUNNING TEST: H1.08 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.08" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:27 on Dec 18,2026
-# SEED 1 TEST H1.08
-# PASS H1.08 checks=600 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 16140 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:33 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [29/128] RUNNING TEST: H1.09 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.09" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:33 on Dec 18,2026
-# SEED 1 TEST H1.09
-# PASS H1.09 checks=361 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 9740 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:39 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [30/128] RUNNING TEST: H1.10 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.10" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:40 on Dec 18,2026
-# SEED 1 TEST H1.10
-# 4400.0 ns INFO prdata có X ngoài chu kỳ truy cập ở 0 chu kỳ (ghi nhận)
-# PASS H1.10 checks=121 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 4400 ns  Iteration: 1  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:47 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [31/128] RUNNING TEST: H1.11 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.11" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:47 on Dec 18,2026
-# SEED 1 TEST H1.11
-# PASS H1.11 checks=75 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 279740 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:13:54 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [32/128] RUNNING TEST: H1.12 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H1.12" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:13:54 on Dec 18,2026
-# SEED 1 TEST H1.12
-# PASS H1.12 checks=160 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 698060 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:14:01 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [33/128] RUNNING TEST: H2.01 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.01" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:14:01 on Dec 18,2026
-# SEED 1 TEST H2.01
-# PASS H2.01 checks=348 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 11100 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:14:08 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [34/128] RUNNING TEST: H2.02 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.02" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:14:09 on Dec 18,2026
-# SEED 1 TEST H2.02
-# PASS H2.02 checks=60 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 97820 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:14:18 on Dec 18,2026, Elapsed time: 0:00:09
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [35/128] RUNNING TEST: H2.03 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.03" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:14:18 on Dec 18,2026
-# SEED 1 TEST H2.03
-# PASS H2.03 checks=39086 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2083966667 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:14:28 on Dec 18,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [36/128] RUNNING TEST: H2.04 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.04" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:14:28 on Dec 18,2026
-# SEED 1 TEST H2.04
-# PASS H2.04 checks=78146 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 3125660 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:14:41 on Dec 18,2026, Elapsed time: 0:00:13
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [37/128] RUNNING TEST: H2.05 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.05" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:14:41 on Dec 18,2026
-# SEED 1 TEST H2.05
-# PASS H2.05 checks=39083 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1042300 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:14:51 on Dec 18,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [38/128] RUNNING TEST: H2.06 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.06" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:14:52 on Dec 18,2026
-# SEED 1 TEST H2.06
-# PASS H2.06 checks=34 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1146460 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:14:59 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [39/128] RUNNING TEST: H2.07 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.07" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:14:59 on Dec 18,2026
-# SEED 1 TEST H2.07
-# PASS H2.07 checks=39099 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2188140 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:15:09 on Dec 18,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [40/128] RUNNING TEST: H2.08 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.08" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:15:09 on Dec 18,2026
-# SEED 1 TEST H2.08
-# PASS H2.08 checks=32 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1100 ns  Iteration: 5  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:15:16 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [41/128] RUNNING TEST: H2.09 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.09" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:15:17 on Dec 18,2026
-# SEED 1 TEST H2.09
-# PASS H2.09 checks=39158 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2085326667 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:15:27 on Dec 18,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [42/128] RUNNING TEST: H2.10 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H2.10" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:15:27 on Dec 18,2026
-# SEED 1 TEST H2.10
-# PASS H2.10 checks=56 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2397800 ns  Iteration: 1  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:15:35 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [43/128] RUNNING TEST: H3.01 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.01" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:15:36 on Dec 18,2026
-# SEED 1 TEST H3.01
-# PASS H3.01 checks=17737 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 295670860 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:18:25 on Dec 18,2026, Elapsed time: 0:02:49
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [44/128] RUNNING TEST: H3.02 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.02" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:18:25 on Dec 18,2026
-# SEED 1 TEST H3.02
-# PASS H3.02 checks=17737 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 148180140 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:19:46 on Dec 18,2026, Elapsed time: 0:01:21
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [45/128] RUNNING TEST: H3.03 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.03" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:19:47 on Dec 18,2026
-# SEED 1 TEST H3.03
-# PASS H3.03 checks=17737 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 74323420 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:20:35 on Dec 18,2026, Elapsed time: 0:00:48
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [46/128] RUNNING TEST: H3.04 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.04" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:20:36 on Dec 18,2026
-# SEED 1 TEST H3.04
-# PASS H3.04 checks=17620 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 37137660 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:21:05 on Dec 18,2026, Elapsed time: 0:00:29
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [47/128] RUNNING TEST: H3.05 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.05" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:21:06 on Dec 18,2026
-# SEED 1 TEST H3.05
-# PASS H3.05 checks=17296 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 18548320 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:21:25 on Dec 18,2026, Elapsed time: 0:00:19
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [48/128] RUNNING TEST: H3.06 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.06" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:21:26 on Dec 18,2026
-# SEED 1 TEST H3.06
-# PASS H3.06 checks=17035 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 12391113333 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:21:40 on Dec 18,2026, Elapsed time: 0:00:14
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [49/128] RUNNING TEST: H3.07 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.07" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:21:41 on Dec 18,2026
-# SEED 1 TEST H3.07
-# PASS H3.07 checks=16252 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 6213026667 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:21:53 on Dec 18,2026, Elapsed time: 0:00:12
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [50/128] RUNNING TEST: H3.08 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.08" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:21:54 on Dec 18,2026
-# SEED 1 TEST H3.08
-# PASS H3.08 checks=50073 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1333820 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:22:04 on Dec 18,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [51/128] RUNNING TEST: H3.09 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.09" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:22:05 on Dec 18,2026
-# SEED 1 TEST H3.09
-# PASS H3.09 checks=74576 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1986700 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:22:17 on Dec 18,2026, Elapsed time: 0:00:12
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [52/128] RUNNING TEST: H3.10 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.10" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:22:17 on Dec 18,2026
-# SEED 1 TEST H3.10
-# PASS H3.10 checks=18958 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 505260 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:22:25 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [53/128] RUNNING TEST: H3.11 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.11" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:22:25 on Dec 18,2026
-# SEED 1 TEST H3.11
-# PASS H3.11 checks=20911 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 557340 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:22:34 on Dec 18,2026, Elapsed time: 0:00:09
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [54/128] RUNNING TEST: H3.12 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.12" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:22:34 on Dec 18,2026
-# SEED 1 TEST H3.12
-# PASS H3.12 checks=9827 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 302300 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:22:42 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [55/128] RUNNING TEST: H3.13 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.13" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:22:42 on Dec 18,2026
-# SEED 1 TEST H3.13
-# PASS H3.13 checks=3335 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 128860 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:22:49 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [56/128] RUNNING TEST: H3.14 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.14" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:22:49 on Dec 18,2026
-# SEED 1 TEST H3.14
-# PASS H3.14 checks=5737 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 287580 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:22:57 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [57/128] RUNNING TEST: H3.15 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.15" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:22:57 on Dec 18,2026
-# SEED 1 TEST H3.15
-# PASS H3.15 checks=3307 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 262140 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:23:03 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [58/128] RUNNING TEST: H3.16 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.16" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:23:04 on Dec 18,2026
-# SEED 1 TEST H3.16
-# PASS H3.16 checks=60570 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2083980 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:23:16 on Dec 18,2026, Elapsed time: 0:00:12
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [59/128] RUNNING TEST: H3.17 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.17" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:23:17 on Dec 18,2026
-# SEED 1 TEST H3.17
-# PASS H3.17 checks=65383 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1741100 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:23:28 on Dec 18,2026, Elapsed time: 0:00:11
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [60/128] RUNNING TEST: H3.18 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.18" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:23:29 on Dec 18,2026
-# SEED 1 TEST H3.18
-# PASS H3.18 checks=1974 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 9923820 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:23:41 on Dec 18,2026, Elapsed time: 0:00:12
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [61/128] RUNNING TEST: H3.19 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.19" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:23:42 on Dec 18,2026
-# SEED 1 TEST H3.19
-# PASS H3.19 checks=19747 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 3018380 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:23:51 on Dec 18,2026, Elapsed time: 0:00:09
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [62/128] RUNNING TEST: H3.20 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.20" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:23:51 on Dec 18,2026
-# SEED 1 TEST H3.20
-# PASS H3.20 checks=15370 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 3131903333 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:24:01 on Dec 18,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [63/128] RUNNING TEST: H3.21 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.21" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:24:02 on Dec 18,2026
-# SEED 1 TEST H3.21
-# PASS H3.21 checks=13561 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1550661667 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:24:12 on Dec 18,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [64/128] RUNNING TEST: H3.22 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.22" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:24:12 on Dec 18,2026
-# SEED 1 TEST H3.22
-# PASS H3.22 checks=10483 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 790280833 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:24:20 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [65/128] RUNNING TEST: H3.23 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.23" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:24:21 on Dec 18,2026
-# SEED 1 TEST H3.23
-# PASS H3.23 checks=3182731 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 84846300 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:28:10 on Dec 18,2026, Elapsed time: 0:03:49
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [66/128] RUNNING TEST: H3.24 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.24" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:28:11 on Dec 18,2026
-# SEED 1 TEST H3.24
-# PASS H3.24 checks=3207433 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 85505020 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:31:13 on Dec 18,2026, Elapsed time: 0:03:02
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [67/128] RUNNING TEST: H3.25 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.25" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:31:13 on Dec 18,2026
-# SEED 1 TEST H3.25
-# PASS H3.25 checks=3122461 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 83239100 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:33:24 on Dec 18,2026, Elapsed time: 0:02:11
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [68/128] RUNNING TEST: H3.26 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.26" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:33:24 on Dec 18,2026
-# SEED 1 TEST H3.26
-# PASS H3.26 checks=3274 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 887320 ns  Iteration: 1  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:33:28 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [69/128] RUNNING TEST: H3.27 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.27" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:33:28 on Dec 18,2026
-# SEED 1 TEST H3.27
-# PASS H3.27 checks=33 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2796524444 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:33:33 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [70/128] RUNNING TEST: H3.28 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.28" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:33:33 on Dec 18,2026
-# SEED 1 TEST H3.28
-# PASS H3.28 checks=3293 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 261540 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:33:38 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [71/128] RUNNING TEST: H3.29 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.29" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:33:38 on Dec 18,2026
-# SEED 1 TEST H3.29
-# PASS H3.29 checks=32684 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 870700 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:33:44 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [72/128] RUNNING TEST: H3.30 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H3.30" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:33:44 on Dec 18,2026
-# SEED 1 TEST H3.30
-# PASS H3.30 checks=6541 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 348020 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:33:48 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [73/128] RUNNING TEST: H4.01 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.01" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:33:49 on Dec 18,2026
-# SEED 1 TEST H4.01
-# PASS H4.01 checks=22111 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 217691721768 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:34:48 on Dec 18,2026, Elapsed time: 0:00:59
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [74/128] RUNNING TEST: H4.02 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.02" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:34:48 on Dec 18,2026
-# SEED 1 TEST H4.02
-# PASS H4.02 checks=22300 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 213337953341 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:35:46 on Dec 18,2026, Elapsed time: 0:00:58
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [75/128] RUNNING TEST: H4.03 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.03" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:35:46 on Dec 18,2026
-# SEED 1 TEST H4.03
-# PASS H4.03 checks=22519 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 209154935032 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:36:45 on Dec 18,2026, Elapsed time: 0:00:59
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [76/128] RUNNING TEST: H4.04 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.04" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:36:46 on Dec 18,2026
-# SEED 1 TEST H4.04
-# PASS H4.04 checks=22006 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 108848070884 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:37:19 on Dec 18,2026, Elapsed time: 0:00:33
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [77/128] RUNNING TEST: H4.05 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.05" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:37:20 on Dec 18,2026
-# SEED 1 TEST H4.05
-# PASS H4.05 checks=22240 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 106670926659 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:37:48 on Dec 18,2026, Elapsed time: 0:00:28
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [78/128] RUNNING TEST: H4.06 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.06" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:37:49 on Dec 18,2026
-# SEED 1 TEST H4.06
-# PASS H4.06 checks=22441 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 104579717516 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:38:20 on Dec 18,2026, Elapsed time: 0:00:31
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [79/128] RUNNING TEST: H4.07 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.07" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:38:20 on Dec 18,2026
-# SEED 1 TEST H4.07
-# PASS H4.07 checks=21817 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 54426185442 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:38:39 on Dec 18,2026, Elapsed time: 0:00:19
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [80/128] RUNNING TEST: H4.08 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.08" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:38:39 on Dec 18,2026
-# SEED 1 TEST H4.08
-# PASS H4.08 checks=22111 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 53337953341 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:38:58 on Dec 18,2026, Elapsed time: 0:00:19
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [81/128] RUNNING TEST: H4.09 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.09" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:38:58 on Dec 18,2026
-# SEED 1 TEST H4.09
-# PASS H4.09 checks=22291 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 52292088758 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:39:16 on Dec 18,2026, Elapsed time: 0:00:18
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [82/128] RUNNING TEST: H4.10 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.10" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:39:16 on Dec 18,2026
-# SEED 1 TEST H4.10
-# PASS H4.10 checks=21451 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 27215342733 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:39:27 on Dec 18,2026, Elapsed time: 0:00:11
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [83/128] RUNNING TEST: H4.11 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.11" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:39:28 on Dec 18,2026
-# SEED 1 TEST H4.11
-# PASS H4.11 checks=21745 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 26670906659 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:39:39 on Dec 18,2026, Elapsed time: 0:00:11
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [84/128] RUNNING TEST: H4.12 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.12" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:39:39 on Dec 18,2026
-# SEED 1 TEST H4.12
-# PASS H4.12 checks=22024 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 26148394391 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:39:51 on Dec 18,2026, Elapsed time: 0:00:12
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [85/128] RUNNING TEST: H4.13 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.13" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:39:51 on Dec 18,2026
-# SEED 1 TEST H4.13
-# PASS H4.13 checks=20977 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 13609801355 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:39:59 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [86/128] RUNNING TEST: H4.14 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.14" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:39:59 on Dec 18,2026
-# SEED 1 TEST H4.14
-# PASS H4.14 checks=21232 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 13337663341 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:07 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [87/128] RUNNING TEST: H4.15 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.15" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:08 on Dec 18,2026
-# SEED 1 TEST H4.15
-# PASS H4.15 checks=21511 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 13076347196 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:16 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [88/128] RUNNING TEST: H4.16 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.16" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:16 on Dec 18,2026
-# SEED 1 TEST H4.16
-# PASS H4.16 checks=20518 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 9074700919 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:23 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [89/128] RUNNING TEST: H4.17 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.17" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:23 on Dec 18,2026
-# SEED 1 TEST H4.17
-# PASS H4.17 checks=20332 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 8893248886 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:30 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [90/128] RUNNING TEST: H4.18 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.18" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:30 on Dec 18,2026
-# SEED 1 TEST H4.18
-# PASS H4.18 checks=20794 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 8719158122 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:38 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [91/128] RUNNING TEST: H4.19 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.19" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:38 on Dec 18,2026
-# SEED 1 TEST H4.19
-# PASS H4.19 checks=19285 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 4539360460 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:44 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [92/128] RUNNING TEST: H4.20 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.20" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:45 on Dec 18,2026
-# SEED 1 TEST H4.20
-# PASS H4.20 checks=19102 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 4449074455 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:51 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [93/128] RUNNING TEST: H4.21 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.21" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:51 on Dec 18,2026
-# SEED 1 TEST H4.21
-# PASS H4.21 checks=18892 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 4361809073 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:40:57 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [94/128] RUNNING TEST: H4.22 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.22" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:40:58 on Dec 18,2026
-# SEED 1 TEST H4.22
-# PASS H4.22 checks=252 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 29747500 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:41:07 on Dec 18,2026, Elapsed time: 0:00:09
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [95/128] RUNNING TEST: H4.23 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.23" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:41:07 on Dec 18,2026
-# SEED 1 TEST H4.23
-# PASS H4.23 checks=180 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 18721460 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:41:15 on Dec 18,2026, Elapsed time: 0:00:08
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [96/128] RUNNING TEST: H4.24 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.24" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:41:15 on Dec 18,2026
-# SEED 1 TEST H4.24
-# PASS H4.24 checks=360 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2715500 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:41:20 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [97/128] RUNNING TEST: H4.25 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.25" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:41:21 on Dec 18,2026
-# SEED 1 TEST H4.25
-# PASS H4.25 checks=216 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 10438380 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:41:27 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [98/128] RUNNING TEST: H4.26 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.26" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:41:27 on Dec 18,2026
-# SEED 1 TEST H4.26
-# PASS H4.26 checks=272 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1602380 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:41:32 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [99/128] RUNNING TEST: H4.27 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.27" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:41:32 on Dec 18,2026
-# SEED 1 TEST H4.27
-# PASS H4.27 checks=108 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 592540 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:41:36 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [100/128] RUNNING TEST: H4.28 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.28" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:41:37 on Dec 18,2026
-# SEED 1 TEST H4.28
-# PASS H4.28 checks=50387 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1807140 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:41:43 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [101/128] RUNNING TEST: H4.29 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.29" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:41:43 on Dec 18,2026
-# SEED 1 TEST H4.29
-# PASS H4.29 checks=180135 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 54470948513 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:42:09 on Dec 18,2026, Elapsed time: 0:00:26
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [102/128] RUNNING TEST: H4.30 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.30" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:42:10 on Dec 18,2026
-# SEED 1 TEST H4.30
-# PASS H4.30 checks=87 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 479901 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:42:14 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [103/128] RUNNING TEST: H4.31 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.31" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:42:14 on Dec 18,2026
-# SEED 1 TEST H4.31
-# PASS H4.31 checks=134 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 8336300 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:42:20 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [104/128] RUNNING TEST: H4.32 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.32" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:42:20 on Dec 18,2026
-# SEED 1 TEST H4.32
-# PASS H4.32 checks=57 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 496300 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:42:24 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [105/128] RUNNING TEST: H4.33 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.33" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:42:25 on Dec 18,2026
-# SEED 1 TEST H4.33
-# PASS H4.33 checks=312 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1490420 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:42:29 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [106/128] RUNNING TEST: H4.34 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.34" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:42:29 on Dec 18,2026
-# SEED 1 TEST H4.34
-# PASS H4.34 checks=68 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2597020 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:42:34 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [107/128] RUNNING TEST: H4.35 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.35" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:42:34 on Dec 18,2026
-# SEED 1 TEST H4.35
-# PASS H4.35 checks=39433 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 4281147587 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:42:41 on Dec 18,2026, Elapsed time: 0:00:07
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [108/128] RUNNING TEST: H4.36 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H4.36" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:42:42 on Dec 18,2026
-# SEED 1 TEST H4.36
-# SWEEP 2400 8N1 -5.00 5.00
-# SWEEP 2400 8E2 -4.75 5.00
-# SWEEP 4800 8N1 -5.00 5.00
-# SWEEP 4800 8E2 -4.75 5.00
-# SWEEP 9600 8N1 -5.00 5.00
-# SWEEP 9600 8E2 -5.00 5.00
-# SWEEP 19200 8N1 -5.00 5.00
-# SWEEP 19200 8E2 -5.00 5.00
-# SWEEP 38400 8N1 -5.00 5.00
-# SWEEP 38400 8E2 -4.75 5.00
-# SWEEP 57600 8N1 -5.00 5.00
-# SWEEP 57600 8E2 -5.00 5.00
-# SWEEP 115200 8N1 -5.00 5.00
-# SWEEP 115200 8E2 -4.50 5.00
-# PASS H4.36 checks=3554 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 897552220 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:46:18 on Dec 18,2026, Elapsed time: 0:03:36
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [109/128] RUNNING TEST: H5.01 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.01" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:46:18 on Dec 18,2026
-# SEED 1 TEST H5.01
-# PASS H5.01 checks=99 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2858060 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:46:23 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [110/128] RUNNING TEST: H5.02 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.02" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:46:23 on Dec 18,2026
-# SEED 1 TEST H5.02
-# PASS H5.02 checks=44 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 634780 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:46:28 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [111/128] RUNNING TEST: H5.03 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.03" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:46:28 on Dec 18,2026
-# SEED 1 TEST H5.03
-# PASS H5.03 checks=85 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 913380 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:46:32 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [112/128] RUNNING TEST: H5.04 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.04" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:46:33 on Dec 18,2026
-# SEED 1 TEST H5.04
-# PASS H5.04 checks=105 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 871501 ns  Iteration: 1  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:46:37 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [113/128] RUNNING TEST: H5.05 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.05" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:46:37 on Dec 18,2026
-# SEED 1 TEST H5.05
-# PASS H5.05 checks=26 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 88181 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:46:42 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [114/128] RUNNING TEST: H5.06 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.06" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:46:42 on Dec 18,2026
-# SEED 1 TEST H5.06
-# PASS H5.06 checks=30 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 1141 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:46:46 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [115/128] RUNNING TEST: H5.07 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.07" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:46:47 on Dec 18,2026
-# SEED 1 TEST H5.07
-# PASS H5.07 checks=622540 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 33692140 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:22 on Dec 18,2026, Elapsed time: 0:00:35
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [116/128] RUNNING TEST: H5.08 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H5.08" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:22 on Dec 18,2026
-# SEED 1 TEST H5.08
-# PASS H5.08 checks=46 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 600060 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:27 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [117/128] RUNNING TEST: H6.01 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.01" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:27 on Dec 18,2026
-# SEED 1 TEST H6.01
-# PASS H6.01 checks=42355 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2258941 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:33 on Dec 18,2026, Elapsed time: 0:00:06
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [118/128] RUNNING TEST: H6.02 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.02" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:33 on Dec 18,2026
-# SEED 1 TEST H6.02
-# PASS H6.02 checks=34 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 262061 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:37 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [119/128] RUNNING TEST: H6.03 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.03" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:38 on Dec 18,2026
-# SEED 1 TEST H6.03
-# PASS H6.03 checks=42 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 401100 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:42 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [120/128] RUNNING TEST: H6.04 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.04" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:42 on Dec 18,2026
-# SEED 1 TEST H6.04
-# PASS H6.04 checks=42 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 366380 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:47 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [121/128] RUNNING TEST: H6.05 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.05" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:47 on Dec 18,2026
-# SEED 1 TEST H6.05
-# PASS H6.05 checks=42 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 539980 ns  Iteration: 3  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:52 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [122/128] RUNNING TEST: H6.06 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.06" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:52 on Dec 18,2026
-# SEED 1 TEST H6.06
-# PASS H6.06 checks=42 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 97941 ns  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:47:56 on Dec 18,2026, Elapsed time: 0:00:04
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [123/128] RUNNING TEST: H6.07 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.07" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:47:56 on Dec 18,2026
-# SEED 1 TEST H6.07
-# 740.0 ns INFO đọc STAT ở chu kỳ 2 sau soft_rst (ghi nhận): prdata = 0x00000001, pslverr = 0
-# PASS H6.07 checks=3330 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 184300 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:48:01 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [124/128] RUNNING TEST: H6.08 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H6.08" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:48:01 on Dec 18,2026
-# SEED 1 TEST H6.08
-# PASS H6.08 checks=3308 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 2475020 ns  Iteration: 2  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:48:06 on Dec 18,2026, Elapsed time: 0:00:05
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [125/128] RUNNING TEST: H7.01 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H7.01" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:48:06 on Dec 18,2026
-# SEED 1 TEST H7.01
-# PASS H7.01 checks=201860 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 142933193333 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:49:02 on Dec 18,2026, Elapsed time: 0:00:56
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [126/128] RUNNING TEST: H7.02 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H7.02" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:49:02 on Dec 18,2026
-# SEED 1 TEST H7.02
-# PASS H7.02 checks=219275 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 345426913333 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:50:53 on Dec 18,2026, Elapsed time: 0:01:51
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [127/128] RUNNING TEST: H7.03 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H7.03" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:50:54 on Dec 18,2026
-# SEED 1 TEST H7.03
-# PASS H7.03 checks=221003 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 951033273333 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:55:04 on Dec 18,2026, Elapsed time: 0:04:10
-# Errors: 0, Warnings: 0
-# 
-# ------------------------------------------------------------------
-# [128/128] RUNNING TEST: H7.04 (SEED=1)
-# ------------------------------------------------------------------
-# ** Note: (vsim-220) 'E:/Quartus_Lite/25.1std_Quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
-# vsim -c -quiet -lib work tb_top_opt "+TEST=H7.04" "+SEED=1" -suppress 2685,2718 
-# Start time: 22:55:04 on Dec 18,2026
-# SEED 1 TEST H7.04
-# PASS H7.04 checks=190478 errors=0
-# ** Note: $finish    : tb/tb_pkg.sv(185)
-#    Time: 134281513333 ps  Iteration: 0  Instance: /tb_top
-# Break in Task report at tb/tb_pkg.sv line 185
-# End time: 22:55:48 on Dec 18,2026, Elapsed time: 0:00:44
+# End time: 16:11:28 on Nov 25,2026, Elapsed time: 0:00:16
 # Errors: 0, Warnings: 0
 # 
 # ==================================================================
-#  TONG KET KET QUA CHAY TU DONG (suites/all.txt)
+#  TONG KET KET QUA CHAY TU DONG (suites/public.txt)
 # ==================================================================
-#  Tong so test : 128
-#  PASS         : 128
+#  Tong so test : 20
+#  PASS         : 20
 #  FAIL         : 0
 #  Chi tiet toan bo log da duoc luu tai: regress_all.log
 # ==================================================================

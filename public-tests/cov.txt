@@ -1,0 +1,217 @@
+Coverage Report by DU with details
+
+=================================================================================
+=== Design Unit: work.parity_check
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         5         1    83.33%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.parity_check
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/parity_check.v
+------------------------------------CASE Branch------------------------------------
+    13              1                    ***0***     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       8         7         1    87.50%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.parity_check --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/parity_check.v
+    13              1     
+
+=================================================================================
+=== Design Unit: work.tx_datapath
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        18        16         2    88.88%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.tx_datapath
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/uart_tx_datapath.v
+------------------------------------CASE Branch------------------------------------
+    22              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 3 hits of 5 branches = 60.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      19        18         1    94.73%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.tx_datapath --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/uart_tx_datapath.v
+    22              1     
+
+=================================================================================
+=== Design Unit: work.tx_fsm
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        21        20         1    95.23%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.tx_fsm
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/uart_tx_controller.v
+------------------------------------CASE Branch------------------------------------
+                                         ***0***     All False Count
+Branch totals: 4 hits of 5 branches = 80.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM Transitions                  6         5         1    83.33%
+
+================================FSM Details================================
+
+FSM Coverage for Design Unit work.tx_fsm --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  51             S0_IDLE                   0
+  60            S1_START                   1
+  71            S2_TRANS                   2
+  82             S3_STOP                   3
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  35                   2          S1_START -> S0_IDLE 
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM Transitions              6         5         1    83.33%
+
+=================================================================================
+=== Design Unit: work.uart_rx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         7         6         1    85.71%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.uart_rx
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/uart_rx.v
+------------------------------------CASE Branch------------------------------------
+    38              1                    ***0***     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       9         8         1    88.88%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.uart_rx --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/uart_rx.v
+    38              1     
+
+=================================================================================
+=== Design Unit: work.uart_rx_controller
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        27        26         1    96.29%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.uart_rx_controller
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../UART_3/uart_rx_controller.v
+------------------------------------CASE Branch------------------------------------
+                                         ***0***     All False Count
+Branch totals: 5 hits of 6 branches = 83.33%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM Transitions                  8         6         2    75.00%
+
+================================FSM Details================================
+
+FSM Coverage for Design Unit work.uart_rx_controller --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  63             S0_IDLE                   0
+  73            S1_START                   1
+  85          S2_RECEIVE                   2
+  95             S3_STOP                   3
+ 105              S4_END                   4
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  34                   4          S2_RECEIVE -> S0_IDLE
+  34                   6          S3_STOP -> S0_IDLE  
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM Transitions              8         6         2    75.00%
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+
+Total Coverage By Design Unit (filtered view): 92.03%

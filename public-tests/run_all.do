@@ -4,8 +4,8 @@
 
 # 1. CẤU HÌNH ĐƯỜNG DẪN & CHẾ ĐỘ CHẠY
 set RTL_DIR     "../UART_3"                ;# Thư mục chứa code RTL (.v)
-set SUITE_FILE  "suites/public.txt"     ;# "suites/public.txt" (20 test P) | "suites/all.txt" (128 test P+H)
-set FILES_F     "files.f"               ;# "files.f" (cho P) | "files_hidden.f" (cho H hoặc all)
+set SUITE_FILE  "suites/all.txt"     ;# "suites/public.txt" (20 test P) | "suites/all.txt" (128 test P+H)
+set FILES_F     "files_hidden.f"               ;# "files.f" (cho P) | "files_hidden.f" (cho H hoặc all)
 set SEED        1                       ;# Seed cho $urandom / randomize
 set LOG_FILE    "regress_all.log"       ;# File lưu toàn bộ log để đọc lại
 

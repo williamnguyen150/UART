@@ -24,7 +24,8 @@ module tx_fsm (
     // lưu trạng thái start mà tx_start đã bật trong 1 chu kỳ để chờ đến khi có cts_n về 0
     reg tx_req;
     always @(posedge clk or negedge rst_n) begin
-        if (!rst_n || soft_rst || state != S0_IDLE) tx_req <= 1'b0;
+        if (!rst_n) tx_req <= 1'b0; //tach chan rst_n rieng ra de yosys biet chan nao la chan async reset :>
+        else if (soft_rst || state != S0_IDLE) tx_req <= 1'b0;
         else if (tx_start) tx_req <= 1'b1;
     end
 

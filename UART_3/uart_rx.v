@@ -12,7 +12,7 @@ module uart_rx (
     input  wire        rx,            // Chân nhận tín hiệu nối tiếp vật lý
     output reg  [7:0]  rx_data,       // Dữ liệu nhận song song (8-bit)
     output wire        rx_busy,       // Cờ báo mạch uart_rx đang bận
-    output reg         rx_done,       // Cờ báo nhận xong khung
+    output wire        rx_done,       // Cờ báo nhận xong khung
     output wire        frame_error,   // Cờ báo lỗi khung (Frame Error)
     output wire        parity_error,  // Cờ báo lỗi Parity
     output wire        rts_n

@@ -77,7 +77,7 @@ module apb_regs (
             TX_DONE <= 1'd1;
         else if (SOFT_RST | tx_done) 
             TX_DONE <= 1'd1;
-        else if (tx_start) 
+        else if (TX_START) 
             TX_DONE <= 1'd0;
     end
 
@@ -102,10 +102,9 @@ module apb_regs (
             FRAME_ERROR <= 1'd0;
             OVERRUN <= 1'd0;
         end else if (rx_done) begin
-            if (~RX_DONE) begin
-                PARITY_ERROR <= parity_error;
-                FRAME_ERROR  <= frame_error;
-            end else OVERRUN <= 1'd1;
+            PARITY_ERROR <= parity_error;
+            FRAME_ERROR <= frame_error;
+            OVERRUN <= RX_DONE;
         end else if ((addr == A_RXDATA) & ~write & access) begin
             PARITY_ERROR <= 1'd0;
             FRAME_ERROR <= 1'd0;
@@ -195,7 +194,7 @@ module apb_regs (
         case (addr)
             A_TXDATA: begin
                 read_en = 1;
-                write_en = ~strb[0] | TX_DONE; // được ghi vào TX_DATA khi đã truyền xong hoặc khi không ghi vào byte cuối thanh ghi
+                write_en = TX_DONE;
                 r_data = {24'd0, TX_DATA};
             end
             A_RXDATA: begin

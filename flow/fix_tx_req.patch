@@ -1,0 +1,12 @@
+--- UART_3/uart_tx_controller.v	2026-12-03 06:16:36.264180258 +0000
++++ UART_3/uart_tx_controller.v	2026-12-03 06:16:36.274595815 +0000
+@@ -24,7 +24,8 @@
+     // lưu trạng thái start mà tx_start đã bật trong 1 chu kỳ để chờ đến khi có cts_n về 0
+     reg tx_req;
+     always @(posedge clk or negedge rst_n) begin
+-        if (!rst_n || soft_rst || state != S0_IDLE) tx_req <= 1'b0;
++        if (!rst_n) tx_req <= 1'b0;
++        else if (soft_rst || state != S0_IDLE) tx_req <= 1'b0;
+         else if (tx_start) tx_req <= 1'b1;
+     end
+ 

@@ -1,0 +1,15 @@
+
+# Simulation outputs & logs
+build/*.vvp
+build/*.vcd
+*.vcd
+*.vvp
+*.log
+
+# Intermediate LibreLane runs (force-add final signoff files below)
+pd/runs/
+
+# OS / editor temp files
+.DS_Store
+*.swp
+*~

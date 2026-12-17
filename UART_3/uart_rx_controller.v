@@ -71,7 +71,7 @@ module uart_rx_controller (
             end
 
             S1_START: begin
-                rx_busy   = 1'b0;
+                rx_busy   = 1'b1;
                 en_shift  = 1'b0;
                 en_cnt    = 1'b1;
                 cnt_mode  = 1'b0;
@@ -106,7 +106,7 @@ module uart_rx_controller (
                 en_cnt       = 1'b0;
                 cnt_mode     = 1'b0;
                 en_shift     = 1'b0;
-                rx_busy      = 1'b1;
+                rx_busy      = 1'b0;
                 rx_done      = 1'b1;
                 parity_error = parity_en & invalid;
                 next_state = S0_IDLE;   // state 1 chu kỳ, về IDLE luôn

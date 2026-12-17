@@ -1,0 +1,160 @@
+
+===== check_setup (clock/IO chua rang buoc, vong combinational, ...) =====
+
+===== SLACK TOM TAT =====
+worst slack max 12.746
+worst slack min 0.265
+tns max 0.000
+wns max 0.000
+
+===== Tan so clock toi da uoc tinh (reg->reg) =====
+clk period_min = 5.26 fmax = 189.98
+
+===== Duong dai nhat (setup) =====
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _1500_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   4.000    4.000 ^ input external delay
+   2.376    6.376 ^ rst_n (in)
+   0.000    6.376 ^ _1500_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+            6.376   data arrival time
+
+  20.000   20.000   clock clk (rise edge)
+   0.000   20.000   clock network delay (ideal)
+  -0.250   19.750   clock uncertainty
+   0.000   19.750   clock reconvergence pessimism
+           19.750 ^ _1500_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.627   19.123   library recovery time
+           19.123   data required time
+-----------------------------------------------------------
+           19.123   data required time
+           -6.376   data arrival time
+-----------------------------------------------------------
+           12.746   slack (MET)
+
+
+Startpoint: _1663_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: uo_out[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ _1663_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.507    0.507 v _1663_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.257    0.764 ^ _0769_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.125    0.889 v _0968_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.132    1.021 v _0969_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.093    1.115 ^ _0970_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.080    1.194 v _0971_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.391    1.585 ^ _0972_/Y (sky130_fd_sc_hd__a211oi_1)
+   0.093    1.678 v _0973_/Y (sky130_fd_sc_hd__nand2_1)
+   0.086    1.764 ^ _0976_/Y (sky130_fd_sc_hd__nand3_1)
+   0.062    1.826 v _0978_/Y (sky130_fd_sc_hd__nand3_1)
+   0.177    2.003 v _1718_/X (sky130_fd_sc_hd__buf_2)
+   0.000    2.003 v uo_out[0] (out)
+            2.003   data arrival time
+
+  20.000   20.000   clock clk (rise edge)
+   0.000   20.000   clock network delay (ideal)
+  -0.250   19.750   clock uncertainty
+   0.000   19.750   clock reconvergence pessimism
+  -4.000   15.750   output external delay
+           15.750   data required time
+-----------------------------------------------------------
+           15.750   data required time
+           -2.003   data arrival time
+-----------------------------------------------------------
+           13.747   slack (MET)
+
+
+
+===== Duong ngan nhat (hold) =====
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _1500_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   1.000    1.000 ^ input external delay
+   2.376    3.376 ^ rst_n (in)
+   0.000    3.376 ^ _1500_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+            3.376   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.100    0.100   clock uncertainty
+   0.000    0.100   clock reconvergence pessimism
+            0.100 ^ _1500_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   1.262    1.362   library removal time
+            1.362   data required time
+-----------------------------------------------------------
+            1.362   data required time
+           -3.376   data arrival time
+-----------------------------------------------------------
+            2.014   slack (MET)
+
+
+Startpoint: _1535_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1533_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ _1535_/CLK (sky130_fd_sc_hd__dfstp_2)
+   0.388    0.388 v _1535_/Q (sky130_fd_sc_hd__dfstp_2)
+   0.000    0.388 v _1533_/D (sky130_fd_sc_hd__dfstp_2)
+            0.388   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.100    0.100   clock uncertainty
+   0.000    0.100   clock reconvergence pessimism
+            0.100 ^ _1533_/CLK (sky130_fd_sc_hd__dfstp_2)
+   0.023    0.123   library hold time
+            0.123   data required time
+-----------------------------------------------------------
+            0.123   data required time
+           -0.388   data arrival time
+-----------------------------------------------------------
+            0.265   slack (MET)
+
+
+
+===== Vi pham timing (setup/hold/recovery/removal) =====
+Group                                   Slack
+---------------------------------------------
+No paths found.
+
+
+===== Vi pham design-rule (slew / capacitance / fanout) - chi in 15 dong dau, day du trong sta_violations.rpt =====
+max slew
+
+Pin                                     Limit     Slew    Slack
+---------------------------------------------------------------
+rst_n                                   1.500    3.472   -1.972 (VIOLATED)
+_1499_/SET_B                            1.500    3.472   -1.972 (VIOLATED)
+_1500_/RESET_B                          1.500    3.472   -1.972 (VIOLATED)
+_1501_/SET_B                            1.500    3.472   -1.972 (VIOLATED)
+_1502_/SET_B                            1.500    3.472   -1.972 (VIOLATED)
+_1503_/RESET_B                          1.500    3.472   -1.972 (VIOLATED)
+_1504_/RESET_B                          1.500    3.472   -1.972 (VIOLATED)
+_1505_/RESET_B                          1.500    3.472   -1.972 (VIOLATED)
+_1506_/RESET_B                          1.500    3.472   -1.972 (VIOLATED)
+_1507_/RESET_B                          1.500    3.472   -1.972 (VIOLATED)
+_1508_/RESET_B                          1.500    3.472   -1.972 (VIOLATED)
+(het)

@@ -1,0 +1,26 @@
+max_delay/setup group clk
+
+                                     Required   Actual
+Endpoint                                Delay    Delay    Slack
+---------------------------------------------------------------
+uo_out[0] (output)                     15.750    2.003   13.747 (MET)
+_1621_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1620_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1619_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1622_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1623_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1624_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1625_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1618_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+_1626_/D (sky130_fd_sc_hd__dfrtp_1)    19.657    4.920   14.736 (MET)
+uo_out[1] (output)                     15.750    0.972   14.778 (MET)
+uo_out[6] (output)                     15.750    0.924   14.826 (MET)
+uo_out[2] (output)                     15.750    0.869   14.881 (MET)
+_1499_/D (sky130_fd_sc_hd__dfstp_2)    19.698    4.657   15.041 (MET)
+_1501_/D (sky130_fd_sc_hd__dfstp_2)    19.698    4.657   15.041 (MET)
+_1572_/D (sky130_fd_sc_hd__dfrtp_1)    19.663    4.568   15.095 (MET)
+_1676_/D (sky130_fd_sc_hd__dfrtp_1)    19.597    4.485   15.112 (MET)
+_1677_/D (sky130_fd_sc_hd__dfrtp_1)    19.597    4.485   15.112 (MET)
+_1574_/D (sky130_fd_sc_hd__dfrtp_1)    19.663    4.545   15.119 (MET)
+_1502_/D (sky130_fd_sc_hd__dfstp_2)    19.648    4.495   15.153 (MET)
+

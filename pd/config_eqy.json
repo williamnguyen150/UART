@@ -1,0 +1,20 @@
+{
+  "DESIGN_NAME": "tt_um_hust_apb_uart",
+  "VERILOG_FILES": [
+    "dir::../UART_3/*.v",
+    "dir::../top/tt_um_hust_apb_uart.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 50,
+  "PL_TARGET_DENSITY_PCT": 60,
+  "RUN_EQY": true,
+  "RUN_KLAYOUT_DRC": true,
+  "FP_PIN_ORDER_CFG": "dir::pin_order.cfg",
+  "FP_IO_MIN_DISTANCE": 6,
+  
+  "DESIGN_REPAIR_MAX_SLEW_PCT": 45,
+  "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 45,
+  "DESIGN_REPAIR_MAX_CAP_PCT": 35,
+  "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 35
+}

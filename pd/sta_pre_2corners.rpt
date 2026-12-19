@@ -1,0 +1,278 @@
+OpenSTA 3.2.0 4e6ff54479 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+
+=== PRE-LAYOUT STA | ss_n40C_1v60 | T_clk=40.0 ns ===
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      40.00        0.00     20.00
+--- Setup / Hold Summary ---
+worst slack max 27.7468
+tns max 0.0000
+worst slack min 0.6774
+tns min 0.0000
+--- Estimated Min Period (gom I/O) ---
+clk period_min = 12.25 fmax = 81.61
+--- Estimated Min Period (reg-to-reg) ---
+clk period_min = 8.21 fmax = 121.84
+--- Critical Setup Path ---
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _2119_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   8.0000    8.0000 ^ input external delay
+   0.0000    8.0000 ^ rst_n (in)
+   0.0000    8.0000 ^ _2119_/SET_B (sky130_fd_sc_hd__dfstp_1)
+             8.0000   data arrival time
+
+  40.0000   40.0000   clock clk (rise edge)
+   0.0000   40.0000   clock network delay (ideal)
+   0.0000   40.0000   clock reconvergence pessimism
+            40.0000 ^ _2119_/CLK (sky130_fd_sc_hd__dfstp_1)
+   0.2657   40.2657   library recovery time
+            40.2657   data required time
+-------------------------------------------------------------
+            40.2657   data required time
+            -8.0000   data arrival time
+-------------------------------------------------------------
+            32.2657   slack (MET)
+
+
+Startpoint: _2218_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: uo_out[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _2218_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.8376    0.8376 v _2218_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.2925    1.1301 ^ _1254_/Y (sky130_fd_sc_hd__nand2_1)
+   0.8305    1.9606 v _1258_/X (sky130_fd_sc_hd__mux2_2)
+   0.2838    2.2444 v _1259_/Y (sky130_fd_sc_hd__a2bb2oi_1)
+   0.2285    2.4729 ^ _1260_/Y (sky130_fd_sc_hd__o32ai_1)
+   0.3595    2.8324 ^ _1266_/X (sky130_fd_sc_hd__and2_1)
+   0.4784    3.3108 ^ _1267_/X (sky130_fd_sc_hd__buf_1)
+   0.2607    3.5715 v _1480_/Y (sky130_fd_sc_hd__nand2_1)
+   0.2979    3.8695 ^ _1481_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.1551    4.0246 v _1483_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2286    4.2532 v _2340_/X (sky130_fd_sc_hd__buf_2)
+   0.0000    4.2532 v uo_out[0] (out)
+             4.2532   data arrival time
+
+  40.0000   40.0000   clock clk (rise edge)
+   0.0000   40.0000   clock network delay (ideal)
+   0.0000   40.0000   clock reconvergence pessimism
+  -8.0000   32.0000   output external delay
+            32.0000   data required time
+-------------------------------------------------------------
+            32.0000   data required time
+            -4.2532   data arrival time
+-------------------------------------------------------------
+            27.7468   slack (MET)
+
+
+--- Critical Hold Path ---
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _2118_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   8.0000    8.0000 ^ input external delay
+   0.0000    8.0000 ^ rst_n (in)
+   0.0000    8.0000 ^ _2118_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             8.0000   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _2118_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.6768    0.6768   library removal time
+             0.6768   data required time
+-------------------------------------------------------------
+             0.6768   data required time
+            -8.0000   data arrival time
+-------------------------------------------------------------
+             7.3232   slack (MET)
+
+
+Startpoint: _2121_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2119_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _2121_/CLK (sky130_fd_sc_hd__dfstp_1)
+   0.6281    0.6281 v _2121_/Q (sky130_fd_sc_hd__dfstp_1)
+   0.0000    0.6281 v _2119_/D (sky130_fd_sc_hd__dfstp_1)
+             0.6281   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _2119_/CLK (sky130_fd_sc_hd__dfstp_1)
+  -0.0493   -0.0493   library hold time
+            -0.0493   data required time
+-------------------------------------------------------------
+            -0.0493   data required time
+            -0.6281   data arrival time
+-------------------------------------------------------------
+             0.6774   slack (MET)
+
+
+OpenSTA 3.2.0 4e6ff54479 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+
+=== PRE-LAYOUT STA | ff_100C_1v95 | T_clk=40.0 ns ===
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      40.00        0.00     20.00
+--- Setup / Hold Summary ---
+worst slack max 30.7364
+tns max 0.0000
+worst slack min 0.2299
+tns min 0.0000
+--- Estimated Min Period (gom I/O) ---
+clk period_min = 9.26 fmax = 107.95
+--- Estimated Min Period (reg-to-reg) ---
+clk period_min = 2.01 fmax = 497.66
+--- Critical Setup Path ---
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _2119_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   8.0000    8.0000 ^ input external delay
+   0.0000    8.0000 ^ rst_n (in)
+   0.0000    8.0000 ^ _2119_/SET_B (sky130_fd_sc_hd__dfstp_1)
+             8.0000   data arrival time
+
+  40.0000   40.0000   clock clk (rise edge)
+   0.0000   40.0000   clock network delay (ideal)
+   0.0000   40.0000   clock reconvergence pessimism
+            40.0000 ^ _2119_/CLK (sky130_fd_sc_hd__dfstp_1)
+   0.0880   40.0880   library recovery time
+            40.0880   data required time
+-------------------------------------------------------------
+            40.0880   data required time
+            -8.0000   data arrival time
+-------------------------------------------------------------
+            32.0880   slack (MET)
+
+
+Startpoint: _2218_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: uo_out[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _2218_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.2933    0.2933 v _2218_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.1022    0.3955 ^ _1254_/Y (sky130_fd_sc_hd__nand2_1)
+   0.2025    0.5980 v _1258_/X (sky130_fd_sc_hd__mux2_2)
+   0.0761    0.6741 v _1259_/Y (sky130_fd_sc_hd__a2bb2oi_1)
+   0.0609    0.7349 ^ _1260_/Y (sky130_fd_sc_hd__o32ai_1)
+   0.0968    0.8318 ^ _1266_/X (sky130_fd_sc_hd__and2_1)
+   0.1541    0.9859 ^ _1267_/X (sky130_fd_sc_hd__buf_1)
+   0.0551    1.0410 v _1480_/Y (sky130_fd_sc_hd__nand2_1)
+   0.0835    1.1245 v _1481_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.0775    1.2020 ^ _1483_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0616    1.2636 ^ _2340_/X (sky130_fd_sc_hd__buf_2)
+   0.0000    1.2636 ^ uo_out[0] (out)
+             1.2636   data arrival time
+
+  40.0000   40.0000   clock clk (rise edge)
+   0.0000   40.0000   clock network delay (ideal)
+   0.0000   40.0000   clock reconvergence pessimism
+  -8.0000   32.0000   output external delay
+            32.0000   data required time
+-------------------------------------------------------------
+            32.0000   data required time
+            -1.2636   data arrival time
+-------------------------------------------------------------
+            30.7364   slack (MET)
+
+
+--- Critical Hold Path ---
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _2118_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   8.0000    8.0000 ^ input external delay
+   0.0000    8.0000 ^ rst_n (in)
+   0.0000    8.0000 ^ _2118_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             8.0000   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _2118_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.1888    0.1888   library removal time
+             0.1888   data required time
+-------------------------------------------------------------
+             0.1888   data required time
+            -8.0000   data arrival time
+-------------------------------------------------------------
+             7.8112   slack (MET)
+
+
+Startpoint: _2149_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2148_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _2149_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.2057    0.2057 ^ _2149_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.0000    0.2057 ^ _2148_/D (sky130_fd_sc_hd__dfrtp_1)
+             0.2057   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _2148_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.0241   -0.0241   library hold time
+            -0.0241   data required time
+-------------------------------------------------------------
+            -0.0241   data required time
+            -0.2057   data arrival time
+-------------------------------------------------------------
+             0.2299   slack (MET)
+
+

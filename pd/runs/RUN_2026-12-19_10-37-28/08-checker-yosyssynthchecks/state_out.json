@@ -1,0 +1,14 @@
+{
+    "json_h": "/foss/designs/UART-main/pd/runs/RUN_2026-12-19_10-37-28/05-yosys-jsonheader/tt_um_hust_apb_uart.h.json",
+    "nl": "/foss/designs/UART-main/pd/runs/RUN_2026-12-19_10-37-28/06-yosys-synthesis/tt_um_hust_apb_uart.nl.v",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 41,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 1414,
+        "design__instance__area": 11239.5296,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

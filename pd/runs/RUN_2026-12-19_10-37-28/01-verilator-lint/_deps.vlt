@@ -1,0 +1,7 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/foss/designs/UART-main/pd/runs/RUN_2026-12-19_10-37-28/tmp/e9fef3a5c7a84541b7261cb52548f255.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/foss/designs/UART-main/pd/runs/RUN_2026-12-19_10-37-28/tmp/e9fef3a5c7a84541b7261cb52548f255.bb.v"
+lint_off -rule UNDRIVEN -file "/foss/designs/UART-main/pd/runs/RUN_2026-12-19_10-37-28/tmp/0e092433e5c94609b7635720449fdf17.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/foss/designs/UART-main/pd/runs/RUN_2026-12-19_10-37-28/tmp/0e092433e5c94609b7635720449fdf17.bb.v"

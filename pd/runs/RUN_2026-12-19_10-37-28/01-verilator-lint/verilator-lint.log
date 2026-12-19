@@ -1,0 +1,201 @@
+%Warning-PINCONNECTEMPTY: /foss/designs/UART-main/UART_3/spi2apb.v:54:10: Instance pin connected by name with empty reference: 'fall_edge_rx'
+   54 |         .fall_edge_rx(), 
+      |          ^~~~~~~~~~~~
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.054
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: /foss/designs/UART-main/UART_3/spi2apb.v:55:10: Instance pin connected by name with empty reference: 'rise_edge_rx'
+   55 |         .rise_edge_rx()
+      |          ^~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /foss/designs/UART-main/UART_3/spi2apb.v:70:10: Instance pin connected by name with empty reference: 'fall_edge_rx'
+   70 |         .fall_edge_rx(), 
+      |          ^~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: /foss/designs/UART-main/UART_3/spi2apb.v:71:10: Instance pin connected by name with empty reference: 'rise_edge_rx'
+   71 |         .rise_edge_rx()
+      |          ^~~~~~~~~~~~
+%Warning-PINMISSING: /foss/designs/UART-main/UART_3/uart_rx.v:59:19: Instance has missing pin: 'rise_edge_rx'
+   59 |     sync_edge_det u_sync_edge (
+      |                   ^~~~~~~~~~~
+                     /foss/designs/UART-main/UART_3/sync_edge_det.v:7:17: ... Location of port declaration
+    7 |     output wire rise_edge_rx
+      |                 ^~~~~~~~~~~~
+                     ... For warning description see https://verilator.org/warn/PINMISSING?v=5.054
+                     ... Use "/* verilator lint_off PINMISSING */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: /foss/designs/UART-main/UART_3/uart_tx.v:34:10: Instance pin connected by name with empty reference: 'fall_edge_rx'
+   34 |         .fall_edge_rx  ()
+      |          ^~~~~~~~~~~~
+%Warning-PINMISSING: /foss/designs/UART-main/UART_3/uart_tx.v:29:19: Instance has missing pin: 'rise_edge_rx'
+   29 |     sync_edge_det u_sync_edge (
+      |                   ^~~~~~~~~~~
+                     /foss/designs/UART-main/UART_3/sync_edge_det.v:7:17: ... Location of port declaration
+    7 |     output wire rise_edge_rx
+      |                 ^~~~~~~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:47:15: Declaration overlaps another with different case: 'TX_DATA'
+   47 |     reg [7:0] TX_DATA;
+      |               ^~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:34:23: ... Location of original declaration
+   34 |     output     [7:0]  tx_data
+      |                       ^~~~~~~
+                      ... For warning description see https://verilator.org/warn/SIMILARNAME?v=5.054
+                      ... Use "/* verilator lint_off SIMILARNAME */" and lint_on around source to disable this message.
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:49:15: Declaration overlaps another with different case: 'RX_DATA'
+   49 |     reg [7:0] RX_DATA;
+      |               ^~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:18:23: ... Location of original declaration
+   18 |     input      [7:0]  rx_data, 
+      |                       ^~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:52:16: Declaration overlaps another with different case: 'PARITY_EN'
+   52 |     reg STOP2, PARITY_EN, PARITY_TYPE, TX_DIS, RX_DIS;
+      |                ^~~~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:32:23: ... Location of original declaration
+   32 |     output            parity_en, 
+      |                       ^~~~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:52:27: Declaration overlaps another with different case: 'PARITY_TYPE'
+   52 |     reg STOP2, PARITY_EN, PARITY_TYPE, TX_DIS, RX_DIS;
+      |                           ^~~~~~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:33:23: ... Location of original declaration
+   33 |     output            parity_type, 
+      |                       ^~~~~~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:54:9: Declaration overlaps another with different case: 'TX_START'
+   54 |     reg TX_START, SOFT_RST;
+      |         ^~~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:25:23: ... Location of original declaration
+   25 |     output            tx_start, 
+      |                       ^~~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:54:19: Declaration overlaps another with different case: 'SOFT_RST'
+   54 |     reg TX_START, SOFT_RST;
+      |                   ^~~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:28:23: ... Location of original declaration
+   28 |     output            soft_rst, 
+      |                       ^~~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:56:9: Declaration overlaps another with different case: 'TX_DONE'
+   56 |     reg TX_DONE, RX_DONE;
+      |         ^~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:21:23: ... Location of original declaration
+   21 |     input             tx_done, 
+      |                       ^~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:56:18: Declaration overlaps another with different case: 'RX_DONE'
+   56 |     reg TX_DONE, RX_DONE;
+      |                  ^~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:23:23: ... Location of original declaration
+   23 |     input             rx_done,
+      |                       ^~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:57:9: Declaration overlaps another with different case: 'PARITY_ERROR'
+   57 |     reg PARITY_ERROR, FRAME_ERROR;
+      |         ^~~~~~~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:19:23: ... Location of original declaration
+   19 |     input             parity_error, 
+      |                       ^~~~~~~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:57:23: Declaration overlaps another with different case: 'FRAME_ERROR'
+   57 |     reg PARITY_ERROR, FRAME_ERROR;
+      |                       ^~~~~~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:20:23: ... Location of original declaration
+   20 |     input             frame_error, 
+      |                       ^~~~~~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:58:10: Declaration overlaps another with different case: 'RX_BUSY'
+   58 |     wire RX_BUSY = rx_busy;
+      |          ^~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:22:23: ... Location of original declaration
+   22 |     input             rx_busy, 
+      |                       ^~~~~~~
+%Warning-SIMILARNAME: /foss/designs/UART-main/UART_3/apb_regs.v:64:16: Declaration overlaps another with different case: 'BAUDDIV'
+   64 |     reg [15:0] BAUDDIV;
+      |                ^~~~~~~
+                      /foss/designs/UART-main/UART_3/apb_regs.v:29:23: ... Location of original declaration
+   29 |     output     [15:0] bauddiv, 
+      |                       ^~~~~~~
+%Warning-WIDTHTRUNC: /foss/designs/UART-main/UART_3/spi_controller.v:18:9: Operator VAR 'S0_IDLE' expects 2 bits on the Initial value, but Initial value's CONST '3'h0' generates 3 bits.
+                                                                         : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_spi_controller'
+   18 |         S0_IDLE    = 3'b000,
+      |         ^~~~~~~
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.054
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: /foss/designs/UART-main/UART_3/spi_controller.v:19:9: Operator VAR 'S1_FILLOUT' expects 2 bits on the Initial value, but Initial value's CONST '3'h1' generates 3 bits.
+                                                                         : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_spi_controller'
+   19 |         S1_FILLOUT = 3'b001,
+      |         ^~~~~~~~~~
+%Warning-WIDTHTRUNC: /foss/designs/UART-main/UART_3/spi_controller.v:20:9: Operator VAR 'S2_SHIFT' expects 2 bits on the Initial value, but Initial value's CONST '3'h2' generates 3 bits.
+                                                                         : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_spi_controller'
+   20 |         S2_SHIFT   = 3'b010,
+      |         ^~~~~~~~
+%Warning-WIDTHTRUNC: /foss/designs/UART-main/UART_3/spi_controller.v:21:9: Operator VAR 'S3_FILLIN' expects 2 bits on the Initial value, but Initial value's CONST '3'h3' generates 3 bits.
+                                                                         : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_spi_controller'
+   21 |         S3_FILLIN  = 3'b011;
+      |         ^~~~~~~~~
+%Warning-WIDTHEXPAND: /foss/designs/UART-main/UART_3/uart_tx.v:27:33: Operator COND expects 4 bits on the Conditional True, but Conditional True's VARREF 'num_stop_bit' generates 1 bits.
+                                                                    : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx'
+   27 |     assign max_baud = baud_mode ? num_stop_bit : (num_data_bit + parity_en + 4'h5);
+      |                                 ^
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.054
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /foss/designs/UART-main/UART_3/uart_tx.v:27:64: Operator ADD expects 4 bits on the LHS, but LHS's VARREF 'num_data_bit' generates 2 bits.
+                                                                    : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_uart_tx'
+   27 |     assign max_baud = baud_mode ? num_stop_bit : (num_data_bit + parity_en + 4'h5);
+      |                                                                ^
+%Warning-WIDTHEXPAND: /foss/designs/UART-main/UART_3/uart_rx.v:28:38: Operator COND expects 4 bits on the Conditional True, but Conditional True's VARREF 'num_stop_bit' generates 1 bits.
+                                                                    : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx'
+   28 |     wire [3:0]  max_baud = baud_mode ? num_stop_bit : (num_data_bit + parity_en + 3'd4);
+      |                                      ^
+%Warning-WIDTHEXPAND: /foss/designs/UART-main/UART_3/uart_rx.v:28:69: Operator ADD expects 4 bits on the LHS, but LHS's VARREF 'num_data_bit' generates 2 bits.
+                                                                    : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_uart_rx'
+   28 |     wire [3:0]  max_baud = baud_mode ? num_stop_bit : (num_data_bit + parity_en + 3'd4);
+      |                                                                     ^
+%Warning-WIDTHEXPAND: /foss/designs/UART-main/UART_3/apb_regs.v:247:44: Operator ADD expects 16 bits on the RHS, but RHS's SEL generates 4 bits.
+                                                                      : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs'
+  247 |     assign bauddiv = {BAUDDIV[11:0], 4'b0} + BAUDDIV[15:12];
+      |                                            ^
+%Warning-WIDTHEXPAND: /foss/designs/UART-main/UART_3/apb_data_buffer.v:61:13: Operator CASE expects 4 bits on the Case expression, but Case expression's VARREF 'cnt' generates 3 bits.
+                                                                            : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_apb_data_buffer'
+   61 |             case (cnt)
+      |             ^~~~
+%Warning-WIDTHEXPAND: /foss/designs/UART-main/UART_3/apb_data_buffer.v:76:9: Operator CASE expects 4 bits on the Case expression, but Case expression's VARREF 'cnt' generates 3 bits.
+                                                                           : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_apb_data_buffer'
+   76 |         case (cnt)
+      |         ^~~~
+%Warning-UNUSEDSIGNAL: /foss/designs/UART-main/UART_3/spi2apb.v:24:10: Signal is not used: 'sync_sclk'
+                                                                     : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb'
+   24 |     wire sync_sclk;
+      |          ^~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.054
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDPARAM: /foss/designs/UART-main/UART_3/apb_data_buffer.v:27:9: Parameter is not used: 'B1'
+                                                                           : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_apb_data_buffer'
+   27 |         B1 = 4'd1, 
+      |         ^~
+                      ... For warning description see https://verilator.org/warn/UNUSEDPARAM?v=5.054
+                      ... Use "/* verilator lint_off UNUSEDPARAM */" and lint_on around source to disable this message.
+%Warning-UNUSEDPARAM: /foss/designs/UART-main/UART_3/apb_data_buffer.v:33:9: Parameter is not used: 'B7'
+                                                                           : ... note: In instance 'tt_um_hust_apb_uart.u_spi2apb.u_apb_data_buffer'
+   33 |         B7 = 4'd7;
+      |         ^~
+%Warning-UNUSEDSIGNAL: /foss/designs/UART-main/UART_3/apb_regs.v:9:23: Bits of signal are not used: 'strb'[3:2]
+                                                                     : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs'
+    9 |     input      [3:0]  strb, 
+      |                       ^~~~
+%Warning-UNUSEDSIGNAL: /foss/designs/UART-main/UART_3/apb_regs.v:10:23: Bits of signal are not used: 'w_data'[31:16]
+                                                                      : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs'
+   10 |     input      [31:0] w_data, 
+      |                       ^~~~~~
+%Warning-UNUSEDSIGNAL: /foss/designs/UART-main/UART_3/apb_regs.v:188:17: Bits of signal are not used: 'next_bauddiv'[15:12]
+                                                                       : ... note: In instance 'tt_um_hust_apb_uart.u_apb_uart.u_apb_regs'
+  188 |     wire [15:0] next_bauddiv = {
+      |                 ^~~~~~~~~~~~
+%Warning-CASEINCOMPLETE: /foss/designs/UART-main/UART_3/uart_rx_controller.v:43:13: Case values incompletely covered (example pattern 0x4)
+   43 |             case (state)
+      |             ^~~~
+                         ... For warning description see https://verilator.org/warn/CASEINCOMPLETE?v=5.054
+                         ... Use "/* verilator lint_off CASEINCOMPLETE */" and lint_on around source to disable this message.
+%Warning-CASEINCOMPLETE: /foss/designs/UART-main/UART_3/uart_rx_controller.v:62:9: Case values incompletely covered (example pattern 0x5)
+   62 |         case (state)
+      |         ^~~~
+%Warning-CASEINCOMPLETE: /foss/designs/UART-main/UART_3/apb_regs.v:161:13: Case values incompletely covered (example pattern 0x1)
+  161 |             case (addr)
+      |             ^~~~
+%Warning-CASEINCOMPLETE: /foss/designs/UART-main/UART_3/apb_data_buffer.v:61:13: Case values incompletely covered (example pattern 0x1)
+   61 |             case (cnt)
+      |             ^~~~
+%Warning-CASEINCOMPLETE: /foss/designs/UART-main/UART_3/apb_master_controller.v:38:9: Case values incompletely covered (example pattern 0x3)
+   38 |         case (state)
+      |         ^~~~
+- V e r i l a t i o n   R e p o r t: Verilator 5.054 2026-11-01 rev v5.054
+- Verilator: Built from 5.158 MB sources in 515 modules, into 0.145 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.204 s (elab=0.077, cvt=0.049, bld=0.000); cpu 0.176 s on 1 threads; allocated 34.660 MB

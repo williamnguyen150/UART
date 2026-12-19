@@ -1,0 +1,41 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Top-level design name: tt_um_hust_apb_uart
+Block boundaries: 0 0 161000 111520
+Horizontal Tracks Origin: 340, Count: 164, Step: 680
+Vertical Tracks Origin: 230, Count: 350, Step: 460
+Placement details for the N side
+Virtual pin count:  0
+Actual pin count:  8
+Total pin count:  8
+Tracks count:  350
+Tracks per pin:  43
+Used tracks count:  302
+Unused track count:  48
+Starting track index:  24
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  8
+Total pin count:  8
+Tracks count:  82
+Tracks per pin:  10
+Used tracks count:  71
+Unused track count:  11
+Starting track index:  5
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  11
+Total pin count:  11
+Tracks count:  82
+Tracks per pin:  7
+Used tracks count:  71
+Unused track count:  11
+Starting track index:  5
+Placement details for the S side
+Virtual pin count:  0
+Actual pin count:  16
+Total pin count:  16
+Tracks count:  350
+Tracks per pin:  21
+Used tracks count:  316
+Unused track count:  34
+Starting track index:  17

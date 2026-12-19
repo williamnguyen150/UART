@@ -1,0 +1,91 @@
+// DESCRIPTION: Verilator output: Waivers generated with --waiver-output
+
+`verilator_config
+
+// Below are suggested waivers. You have three options:
+//   1. Fix the reason for the linter warning in the Verilog sources
+//   2. Keep the waiver permanently if you are sure it is okay
+//   3. Keep the waiver temporarily to suppress the output
+
+// lint_off -rule PINCONNECTEMPTY -file "*/foss/designs/UART-main/UART_3/spi2apb.v" -match "Instance pin connected by name with empty reference: 'fall_edge_rx'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*/foss/designs/UART-main/UART_3/spi2apb.v" -match "Instance pin connected by name with empty reference: 'rise_edge_rx'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*/foss/designs/UART-main/UART_3/spi2apb.v" -match "Instance pin connected by name with empty reference: 'fall_edge_rx'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*/foss/designs/UART-main/UART_3/spi2apb.v" -match "Instance pin connected by name with empty reference: 'rise_edge_rx'*"
+
+// lint_off -rule PINMISSING -file "*/foss/designs/UART-main/UART_3/uart_rx.v" -match "Instance has missing pin: 'rise_edge_rx'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*/foss/designs/UART-main/UART_3/uart_tx.v" -match "Instance pin connected by name with empty reference: 'fall_edge_rx'*"
+
+// lint_off -rule PINMISSING -file "*/foss/designs/UART-main/UART_3/uart_tx.v" -match "Instance has missing pin: 'rise_edge_rx'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'TX_DATA'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'RX_DATA'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'PARITY_EN'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'PARITY_TYPE'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'TX_START'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'SOFT_RST'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'TX_DONE'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'RX_DONE'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'PARITY_ERROR'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'FRAME_ERROR'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'RX_BUSY'*"
+
+// lint_off -rule SIMILARNAME -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Declaration overlaps another with different case: 'BAUDDIV'*"
+
+// lint_off -rule WIDTHTRUNC -file "*/foss/designs/UART-main/UART_3/spi_controller.v" -match "Operator VAR 'S0_IDLE' expects 2 bits on the Initial value, but Initial value's CONST '3'h0' generates 3 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/foss/designs/UART-main/UART_3/spi_controller.v" -match "Operator VAR 'S1_FILLOUT' expects 2 bits on the Initial value, but Initial value's CONST '3'h1' generates 3 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/foss/designs/UART-main/UART_3/spi_controller.v" -match "Operator VAR 'S2_SHIFT' expects 2 bits on the Initial value, but Initial value's CONST '3'h2' generates 3 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/foss/designs/UART-main/UART_3/spi_controller.v" -match "Operator VAR 'S3_FILLIN' expects 2 bits on the Initial value, but Initial value's CONST '3'h3' generates 3 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/foss/designs/UART-main/UART_3/uart_tx.v" -match "Operator COND expects 4 bits on the Conditional True, but Conditional True's VARREF 'num_stop_bit' generates 1 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/foss/designs/UART-main/UART_3/uart_tx.v" -match "Operator ADD expects 4 bits on the LHS, but LHS's VARREF 'num_data_bit' generates 2 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/foss/designs/UART-main/UART_3/uart_rx.v" -match "Operator COND expects 4 bits on the Conditional True, but Conditional True's VARREF 'num_stop_bit' generates 1 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/foss/designs/UART-main/UART_3/uart_rx.v" -match "Operator ADD expects 4 bits on the LHS, but LHS's VARREF 'num_data_bit' generates 2 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Operator ADD expects 16 bits on the RHS, but RHS's SEL generates 4 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/foss/designs/UART-main/UART_3/apb_data_buffer.v" -match "Operator CASE expects 4 bits on the Case expression, but Case expression's VARREF 'cnt' generates 3 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/foss/designs/UART-main/UART_3/apb_data_buffer.v" -match "Operator CASE expects 4 bits on the Case expression, but Case expression's VARREF 'cnt' generates 3 bits.*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/foss/designs/UART-main/UART_3/spi2apb.v" -match "Signal is not used: 'sync_sclk'*"
+
+// lint_off -rule UNUSEDPARAM -file "*/foss/designs/UART-main/UART_3/apb_data_buffer.v" -match "Parameter is not used: 'B1'*"
+
+// lint_off -rule UNUSEDPARAM -file "*/foss/designs/UART-main/UART_3/apb_data_buffer.v" -match "Parameter is not used: 'B7'*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Bits of signal are not used: 'strb'[3:2]*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Bits of signal are not used: 'w_data'[31:16]*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Bits of signal are not used: 'next_bauddiv'[15:12]*"
+
+// lint_off -rule CASEINCOMPLETE -file "*/foss/designs/UART-main/UART_3/uart_rx_controller.v" -match "Case values incompletely covered (example pattern 0x4)*"
+
+// lint_off -rule CASEINCOMPLETE -file "*/foss/designs/UART-main/UART_3/uart_rx_controller.v" -match "Case values incompletely covered (example pattern 0x5)*"
+
+// lint_off -rule CASEINCOMPLETE -file "*/foss/designs/UART-main/UART_3/apb_regs.v" -match "Case values incompletely covered (example pattern 0x1)*"
+
+// lint_off -rule CASEINCOMPLETE -file "*/foss/designs/UART-main/UART_3/apb_data_buffer.v" -match "Case values incompletely covered (example pattern 0x1)*"
+
+// lint_off -rule CASEINCOMPLETE -file "*/foss/designs/UART-main/UART_3/apb_master_controller.v" -match "Case values incompletely covered (example pattern 0x3)*"
+

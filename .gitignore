@@ -13,3 +13,10 @@ pd/runs/
 .DS_Store
 *.swp
 *~
+*.lib
+*.lib.gz
+*.vcd
+*.vvp
+pd/runs/run_50mhz/
+pd/runs/RUN_2026-12-18_04-57-09/*
+!pd/runs/RUN_2026-12-18_04-57-09/final/

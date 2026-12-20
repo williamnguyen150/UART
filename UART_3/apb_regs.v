@@ -77,7 +77,7 @@ module apb_regs (
             TX_DONE <= 1'd1;
         else if (SOFT_RST | tx_done) 
             TX_DONE <= 1'd1;
-        else if (TX_START) 
+        else if (tx_start) 
             TX_DONE <= 1'd0;
     end
 
@@ -102,9 +102,12 @@ module apb_regs (
             FRAME_ERROR <= 1'd0;
             OVERRUN <= 1'd0;
         end else if (rx_done) begin
-            PARITY_ERROR <= parity_error;
-            FRAME_ERROR <= frame_error;
-            OVERRUN <= RX_DONE;
+            if (~RX_DONE) begin
+                PARITY_ERROR <= parity_error;
+                FRAME_ERROR  <= frame_error;
+            end else begin
+                OVERRUN      <= 1'd1;
+            end
         end else if ((addr == A_RXDATA) & ~write & access) begin
             PARITY_ERROR <= 1'd0;
             FRAME_ERROR <= 1'd0;
@@ -194,7 +197,7 @@ module apb_regs (
         case (addr)
             A_TXDATA: begin
                 read_en = 1;
-                write_en = TX_DONE;
+                write_en = ~strb[0] | TX_DONE;
                 r_data = {24'd0, TX_DATA};
             end
             A_RXDATA: begin
